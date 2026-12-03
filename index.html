@@ -1,0 +1,1948 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>window.PC_DEMO = true; window.PC_API = "https://docs.paid.care";</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fff6ef">
+<meta name="apple-mobile-web-app-title" content="Paid.care">
+<link rel="icon" href="roo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Paid.care – Finish your onboarding</title>
+<meta name="description" content="Upload your documents and sign your forms from your phone in a few minutes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paid.care">
+<meta property="og:title" content="Paid.care – Finish your onboarding from your phone">
+<meta property="og:description" content="Upload your documents and sign your forms in a few minutes. No emails, no printing.">
+<meta property="og:image" content="https://paidcare-docs.netlify.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid.care caregiver onboarding checklist on a phone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://paidcare-docs.netlify.app/og.png">
+<style>
+  :root{
+    --cream:#fff6ef; --white:#fff; --ink:#1c1c1b; --muted:#6a6560; --line:#f0dccb;
+    --coral:#ef5d5c; --coral-action:#cf4342; --coral-text:#b64040; --coral-tint:#fde3e3;
+    --sky:#f7b283; --sky-tint:#fde8d6; --orange-tint:#fff0e4; --green:#2e7d32; --green-tint:#e4f3e5;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{background:var(--cream)}
+  body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;min-height:100dvh;display:flex;flex-direction:column}
+  header{display:flex;align-items:center;justify-content:space-between;padding:calc(10px + env(safe-area-inset-top)) 18px 8px;gap:12px}
+  .brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none}
+  .brand svg{width:34px;height:34px}
+  .brand span{color:var(--coral)}
+  .call{font-size:14px;color:var(--coral-text);text-decoration:none;font-weight:700;white-space:nowrap;background:var(--white);border:1px solid var(--line);padding:8px 12px;border-radius:999px}
+  main{flex:1;display:flex;flex-direction:column;padding:4px 16px calc(96px + env(safe-area-inset-bottom));max-width:480px;width:100%;margin:0 auto}
+  .dots{display:flex;gap:6px;margin:6px 2px 14px}
+  .dots i{flex:1;height:6px;border-radius:3px;background:#f3dfd0}
+  .dots i.on{background:var(--coral)}
+  .dots i.done{background:var(--sky)}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;box-shadow:0 4px 24px rgba(28,28,27,.06)}
+  h1{font-size:27px;line-height:1.18;letter-spacing:-.02em;margin:0 0 10px}
+  h2{font-size:23px;line-height:1.22;letter-spacing:-.02em;margin:0 0 8px}
+  p{margin:0 0 12px}
+  .muted{color:var(--muted)}
+  .small{font-size:14px}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--coral-text);margin-bottom:8px}
+  .hero{display:flex;align-items:flex-end;gap:12px;margin:-6px 0 6px}
+  .hero svg{width:96px;height:96px;flex:none;margin-left:-8px}
+  .bubble{position:relative;background:var(--orange-tint);border-radius:14px;padding:10px 14px;font-size:15px;font-weight:600;color:var(--ink);margin-bottom:14px}
+  .bubble:after{content:"";position:absolute;left:28px;bottom:-8px;border:8px solid transparent;border-top-color:var(--orange-tint);border-bottom:0}
+  ul.checks{list-style:none;padding:0;margin:10px 0 16px}
+  ul.checks li{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:var(--cream)}
+  ul.checks li .ic{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:14px;font-weight:800;background:var(--coral-tint);color:var(--coral-text)}
+  ul.checks li.done .ic{background:var(--green-tint);color:var(--green)}
+  ul.checks li.done{opacity:.7}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 18px;border-radius:14px;border:0;font:inherit;font-weight:700;font-size:17px;cursor:pointer;text-decoration:none;margin-top:10px;min-height:56px;-webkit-tap-highlight-color:transparent}
+  .btn.primary{background:var(--coral);color:#fff;box-shadow:0 6px 18px rgba(239,93,92,.28)}
+  .btn.primary:active{background:var(--coral-action)}
+  .btn.secondary{background:var(--sky-tint);color:var(--ink)}
+  .btn.ghost{background:transparent;color:var(--muted);font-weight:600;border:1px solid var(--line);min-height:48px;padding:12px 16px}
+  .btn:disabled{opacity:.55;cursor:default}
+  .btn svg{width:22px;height:22px;flex:none}
+  .roo-tip{display:flex;gap:10px;align-items:flex-start;margin:14px 0}
+  .roo-tip svg{width:44px;height:44px;flex:none;margin-top:2px}
+  .roo-tip .tip{flex:1;background:var(--orange-tint);border-radius:14px;padding:12px 14px;font-size:15px;position:relative}
+  .roo-tip .tip:before{content:"";position:absolute;left:-7px;top:16px;border:7px solid transparent;border-right-color:var(--orange-tint);border-left:0}
+  .tip b{display:block;margin-bottom:3px;color:var(--coral-text)}
+  .help{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+  .preview{display:flex;gap:12px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:10px;margin:12px 0}
+  .preview img{width:64px;height:64px;object-fit:cover;border-radius:8px;background:#eee}
+  .preview .name{font-size:14px;word-break:break-all}
+  .bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:8px}
+  .bar i{display:block;height:100%;width:0;background:var(--coral);transition:width .3s}
+  .success{display:flex;align-items:center;gap:12px;background:var(--green-tint);color:var(--green);border-radius:12px;padding:12px 14px;font-weight:700;margin:10px 0}
+  .success svg{width:24px;height:24px;flex:none}
+  .error{background:var(--coral-tint);color:var(--coral-text);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+  .hidden{display:none !important}
+  input[type=file]{display:none}
+  select.field,textarea.field{font:inherit;padding:14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:var(--white);margin:6px 0 10px;color:var(--ink)}
+  input.field,input[type=number]{font:inherit;padding:14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:var(--white);margin:6px 0 10px;color:var(--ink)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .linkbtn{display:block;margin:12px auto 0;background:none;border:0;font:inherit;font-size:15px;font-weight:700;color:var(--coral-text);text-decoration:underline;text-underline-offset:3px}
+  .refnote{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0 14px;font-size:15px}
+  input[type=date],input[type=tel]{font:inherit;padding:14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:var(--white);margin:8px 0 4px;color:var(--ink)}
+  input:focus{outline:2px solid var(--sky);border-color:var(--sky)}
+  footer{text-align:center;font-size:13px;color:var(--muted);padding:12px 90px calc(8px + env(safe-area-inset-bottom)) 16px}
+  footer a{color:var(--coral-text);font-weight:600}
+  .avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--white);box-shadow:0 4px 14px rgba(28,28,27,.15);background:var(--sky-tint)}
+  .hero .avatar{margin-left:-2px}
+  .roo-tip .avatar{width:44px;height:44px;border-width:2px;margin-top:2px}
+  /* Roo: a little helper that hops in from the corner */
+  #roo-helper{position:fixed;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;display:flex;align-items:flex-end;gap:6px;pointer-events:none;flex-direction:row-reverse}
+  #roo-helper svg{width:64px;height:64px;transform-origin:50% 90%;animation:idle 2.6s ease-in-out infinite}
+  #roo-helper.hop svg{animation:bigHop .9s cubic-bezier(.3,1.4,.5,1) 1, idle 2.6s ease-in-out .9s infinite}
+  #roo-helper.cheer svg{animation:cheer 1.2s ease-in-out 2, idle 2.6s ease-in-out 2.4s infinite}
+  #roo-helper .say{background:var(--white);border:1px solid var(--line);border-radius:14px 14px 4px 14px;padding:8px 12px;font-size:14px;font-weight:700;color:var(--ink);box-shadow:0 4px 14px rgba(28,28,27,.12);max-width:190px;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s;margin-bottom:14px}
+  #roo-helper.talk .say{opacity:1;transform:none}
+  @keyframes idle{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2deg)}}
+  @keyframes bigHop{0%{transform:translateY(60px) scale(.8);opacity:0}60%{transform:translateY(-16px) scale(1.05);opacity:1}100%{transform:translateY(0)}}
+  @keyframes cheer{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-14px) rotate(-10deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-14px) rotate(10deg)}}
+  @media (prefers-reduced-motion: reduce){#roo-helper svg{animation:none !important}}
+  #roo-helper button.roo-btn{pointer-events:auto;background:none;border:0;padding:0;cursor:pointer;position:relative}
+  #roo-helper .ask{position:absolute;top:-6px;left:-6px;background:var(--coral);color:#fff;font-size:11px;font-weight:800;border-radius:999px;padding:2px 7px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+  #roo-chat{position:fixed;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;width:min(400px,calc(100vw - 20px));height:min(560px,calc(100vh - 90px));background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 40px rgba(28,28,27,.25);display:flex;flex-direction:column;overflow:hidden}
+  #roo-chat.hidden{display:none}
+  .hdr-r{display:flex;align-items:center;gap:8px}
+  .langbtn{background:var(--white);border:1.5px solid var(--line);border-radius:999px;padding:8px 12px;font:inherit;font-size:14px;font-weight:700;color:var(--ink);cursor:pointer;white-space:nowrap}
+  #langmenu{position:fixed;inset:0;z-index:90;background:rgba(28,28,27,.4);display:flex;align-items:flex-end;justify-content:center}
+  #langmenu.hidden{display:none}
+  #langmenu .lm-card{background:var(--white);width:min(480px,100%);max-height:80vh;border-radius:20px 20px 0 0;display:flex;flex-direction:column;overflow:hidden}
+  #langmenu .lm-h{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}
+  #langmenu .lm-h button{background:none;border:0;font-size:26px;color:var(--muted);cursor:pointer}
+  #langmenu .lm-list{overflow:auto;padding:8px}
+  #langmenu .lm-list button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:12px;padding:12px 14px;font:inherit;font-size:17px;color:var(--ink);cursor:pointer}
+  #langmenu .lm-list button.on{background:var(--cream);font-weight:700}
+  #langmenu .lm-list button.top{font-size:19px;font-weight:700}
+  .trpill{position:fixed;left:50%;top:8px;transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;display:none}
+  .trpill.on{display:block}
+  #roo-chat header{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--cream);position:static}
+  #roo-chat header svg{width:36px;height:36px}
+  #roo-chat header b{flex:1;font-size:16px}
+  #roo-chat header button{background:none;border:0;font-size:26px;line-height:1;color:var(--muted);cursor:pointer;padding:0 4px}
+  #roo-chat .msgs{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+  #roo-chat .m{max-width:85%;padding:9px 12px;border-radius:14px;font-size:15px;line-height:1.4;white-space:pre-wrap}
+  #roo-chat .m.roo{background:var(--cream);border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+  #roo-chat .m.me{background:var(--coral);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+  #roo-chat .chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+  #roo-chat .chips button{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
+  #roo-chat form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+  #roo-chat input{flex:1;font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;min-width:0}
+  #roo-chat .talkbar{display:none;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--line);background:#fff6ef}
+  #roo-chat.talking .talkbar{display:flex}
+  #roo-chat.talking form{display:none}
+  #roo-chat .talkbar .orb{width:38px;height:38px;border-radius:50%;background:var(--coral);flex:none;box-shadow:0 0 0 0 rgba(239,93,92,.5)}
+  #roo-chat .talkbar.listening .orb{animation:rpulse 1.2s infinite}
+  #roo-chat .talkbar.speaking .orb{background:#2e7d32;animation:rpulse 1.6s infinite}
+  #roo-chat .talkbar.thinking .orb{background:#e8944a}
+  @keyframes rpulse{0%{box-shadow:0 0 0 0 rgba(239,93,92,.55)}70%{box-shadow:0 0 0 14px rgba(239,93,92,0)}100%{box-shadow:0 0 0 0 rgba(239,93,92,0)}}
+  #roo-chat .talkbar .st{flex:1;font-size:14px;color:var(--ink);line-height:1.3}
+  #roo-chat .talkbar .st small{display:block;color:var(--muted)}
+  #roo-chat .talkbar button{background:var(--white);border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink)}
+  #roo-chat header .talk{font-size:14px;font-weight:700;color:#fff;background:var(--coral);border-radius:999px;padding:6px 12px;line-height:1.2}
+  #roo-chat form .mic{background:var(--white);color:var(--coral);border:1.5px solid var(--line);padding:0 12px;font-size:18px}
+  #roo-chat form button{background:var(--coral);color:#fff;border:0;border-radius:12px;padding:0 14px;font:inherit;font-weight:700;cursor:pointer}
+  .form{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px 4px;margin:8px 0 14px;max-height:260px;overflow:auto}
+  .form ol{padding-left:18px;margin:0 0 8px}
+  .form li{margin-bottom:8px}
+  .lbl{display:block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .sigwrap{position:relative;border:1.5px dashed var(--sky);border-radius:12px;background:var(--white);height:150px;margin:6px 0 10px;touch-action:none}
+  .sigwrap canvas{width:100%;height:100%;display:block;border-radius:12px}
+  .sigwrap .clear{position:absolute;top:8px;right:8px;font:inherit;font-size:13px;font-weight:700;color:var(--coral-text);background:var(--coral-tint);border:0;border-radius:999px;padding:4px 10px}
+  .sigwrap:before{content:"×";position:absolute;left:12px;bottom:28px;color:var(--sky);font-size:20px;pointer-events:none}
+  .sigwrap:after{content:"";position:absolute;left:12px;right:12px;bottom:26px;border-bottom:1px solid var(--line);pointer-events:none}
+  .agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin:4px 0 8px}
+  .agree input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--coral)}
+  .back{display:inline-flex;align-items:center;gap:4px;background:none;border:0;padding:6px 2px;margin:0 0 2px;font:inherit;font-size:15px;font-weight:600;color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .back:active{color:var(--ink)}
+  .ccu{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+  .ccu-label{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--coral-text);margin-bottom:4px}
+  .ccu-name{font-weight:700;line-height:1.3}
+  .ccu-phone{font-size:24px;font-weight:800;letter-spacing:.01em;margin-top:4px}
+  .celebrate{display:flex;justify-content:center;margin:-4px 0 8px}
+  .celebrate svg{width:140px;height:140px;animation:hop 1.1s ease-in-out infinite}
+  @keyframes hop{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+  @media (prefers-reduced-motion: reduce){.celebrate svg{animation:none}}
+  @media (max-width:360px){h1{font-size:24px}.hero svg,.hero .avatar{width:80px;height:80px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="roo" viewBox="0 0 1152 1152">
+    <path fill="#f7b283" d="m63.91,351.69s155.86,35.65,224.11,78.44c68.25,42.79,186.42,121.23,186.42,121.23,0,0,45.84-67.23,65.2-87.61,19.36-20.37,63.16-69.27,83.53-59.08,20.37,10.19,12.22,65.2,12.22,65.2,0,0,47.88-53.99,86.59-89.65,38.71-35.65,135.49-93.72,135.49-93.72,0,0,12.22,48.9,0,121.23-12.22,72.33-23.43,112.06-23.43,112.06,0,0,65.2,4.07,116.13,8.15,50.94,4.07,127.34,10.19,139.56,23.43,12.22,13.24,36.67,47.88,34.64,101.87-2.04,53.99-15.28,114.09-64.18,139.56-48.9,25.47-82.51,22.41-109,17.32-26.49-5.09-47.88-20.37-77.42-11.21-29.54,9.17-42.79,43.8-82.51,69.27-39.73,25.47-74.37,45.84-146.69,46.86-72.33,1.02-120.21-15.28-154.84-34.64-34.64-19.36-69.98-48.4-73.35-103.91-3.34-55.19,21.39-136.42,21.39-136.42,0,0-98.64,56.33-164.01,38.62-73.78-19.98-130.64-102.26-150.77-140.58-38.98-74.21-59.08-186.42-59.08-186.42Z"/>
+    <path fill="#ef5d5c" d="m146.86,432.15s64.24,23.03,105.92,45.98c77.72,42.8,156.68,112.09,156.68,112.09,0,0-75.83,46.55-128.79,25.04-93.47-37.96-133.8-183.11-133.8-183.11Z"/>
+    <g fill="none" stroke="#252524" stroke-width="29" stroke-linecap="round">
+      <path d="m684.46,646.66s20.94-39.05,44.71-40.18c23.77-1.13,40.75,40.18,40.75,40.18"/>
+      <path d="m1101.46,693.92s-38.89,33.84-76.85,29.49c-37.96-4.34-59.05-49.13-59.05-49.13"/>
+      <path d="m1048.66,619.86s2.16,22.96-.75,45.67c-2.68,20.9-24.09,47.24-24.09,47.24"/>
+      <path stroke-width="7" d="m788.76,632.83s-.25-16.89-5.34-26.22"/>
+    </g>
+    <ellipse fill="#252524" cx="1049.02" cy="588.11" rx="65.89" ry="49.19"/>
+    <g fill="none" stroke="#ef5d5c" stroke-width="15"><circle cx="867.4" cy="601.27" r="5.19"/><circle cx="916.38" cy="612.18" r="5.72"/><circle cx="883.46" cy="646.78" r="5.35"/></g>
+  </symbol>
+</svg>
+<header>
+  <a class="brand" href="index.html" aria-label="Paid.care documents home"><svg><use href="#roo"/></svg><span style="color:var(--ink)">Paid<span>.care</span></span></a>
+  <div class="hdr-r"><button type="button" class="langbtn" id="langbtn" aria-label="Change language / Cambiar idioma">🌐 <span id="langname">Español?</span></button><a class="call" href="tel:+13122411839">Call us</a></div>
+</header>
+<div id="langmenu" class="hidden" role="dialog" aria-label="Choose a language"><div class="lm-card"><div class="lm-h"><b>Language · Idioma</b><button type="button" id="langclose" aria-label="Close">×</button></div><div class="lm-list" id="langlist"></div></div></div>
+<main id="app">
+  <div class="card"><p class="muted">Loading your checklist…</p></div>
+</main>
+<div id="roo-helper"><button type="button" class="roo-btn" id="roo-open" aria-label="Ask Roo a question"><span class="ask">Ask me</span><svg aria-hidden="true"><use href="#roo"/></svg></button><div class="say" aria-hidden="true"></div></div>
+<div id="roo-chat" class="hidden" role="dialog" aria-label="Ask Roo">
+  <header><svg aria-hidden="true"><use href="#roo"/></svg><b>Ask Roo</b><button type="button" class="talk hidden" id="roo-talk" aria-label="Talk to Roo out loud">🎙 Talk</button><button type="button" id="roo-close" aria-label="Close">×</button></header>
+  <div class="msgs" id="roo-msgs"></div>
+  <div class="chips" id="roo-chips"></div>
+  <div class="talkbar" id="roo-talkbar"><div class="orb"></div><div class="st" id="roo-st">Listening…</div><button type="button" id="roo-stop">Stop</button></div>
+  <form id="roo-form"><input id="roo-in" autocomplete="off" placeholder="Type your question…" maxlength="600"><button type="button" class="mic hidden" id="roo-mic" aria-label="Talk instead">🎙</button><button type="submit">Send</button></form>
+</div>
+<footer>Your documents go straight into your Paid.care file. Questions? <a href="tel:+13122411839">312-241-1839</a></footer>
+
+<script>
+// ---------- Demo mode: docs.paid.care/demo ----------
+// A safe sandbox for the team: a pretend caregiver ("Maria"), nothing is sent to HubSpot, nobody is texted.
+// Roo and the language picker still work for real. Pick a scenario from the bar at the top.
+(() => {
+  // GitHub Pages copy sets window.PC_DEMO (always demo) and window.PC_API (live API for Roo + translation only).
+  const GH = !!window.PC_DEMO, API = window.PC_API || "", HOME = GH ? location.pathname : "/demo";
+  if (!GH && !/^\/(demo|d\/demo)\b/.test(location.pathname)) return;
+  const qs = new URLSearchParams(location.search), sc = qs.get("s") || "new";
+  if (!GH) history.replaceState(null, "", "/d/demo" + location.search);
+  const ALL = ["chri", "id", "fingerprinting", "education", "car_insurance", "care_courses", "handbook"];
+  const SC = {
+    new:     { label: "New caregiver (CCP, client 60+)", done: [] },
+    hsp:     { label: "HSP caregiver (client under 60)", done: [], hsp: true },
+    gated:   { label: "Need ID/CHRI stage (only app + ID)", done: [], gated: true },
+    midway:  { label: "Halfway done, LiveScan form sent", done: ["chri", "id", "education"], ls: true },
+    almost:  { label: "Almost done (just the handbook)", done: ["chri", "id", "fingerprinting", "education", "car_insurance", "care_courses"] },
+    visit:   { label: "All docs in, home visit not scheduled", done: ALL, visit: true },
+  };
+  const cfg = SC[sc] || SC.new;
+  const today = new Date(), iso = d => d.toISOString().slice(0, 10);
+  const S = {
+    contactId: "demo", state: "IL", firstName: "Maria", fullName: "Maria Lopez", onboarderFirst: "Kirsten", signoff: "Kirsten, your Paid.care onboarder",
+    items: ALL.map(k => ({ key: k, done: cfg.done.includes(k) })), hspEligible: !!cfg.hsp, gated: !!cfg.gated, dealId: "demo",
+    dealStage: cfg.gated ? "1425808443" : "1333136224", homeVisitDone: !cfg.visit, homeVisitDate: null,
+    ccuName: "Senior Services of Central Illinois", ccuPhone: "2175550123", crFirst: "Rosa", referralDate: iso(new Date(today - 5 * 864e5)),
+    livescan: cfg.ls ? { available: true, viewable: false, sent: iso(new Date(today - 3 * 864e5)), expires: iso(new Date(today.getTime() + 7 * 864e5)), expired: false, hasReceipt: false } : { available: false },
+    prefill: { first: "Maria", last: "Lopez", phone: "3125550100", email: "maria@example.com", address: "123 Main St", city: "Chicago", state: "IL", zip: "60601" },
+    letterToken: "demo", reminders: false,
+  };
+  const done = k => { const i = S.items.find(x => x.key === k); if (i) i.done = true; };
+  const ok = (extra = {}) => new Response(JSON.stringify({ ok: true, demo: true, session: S, ...extra }), { headers: { "content-type": "application/json" } });
+  const real = window.fetch.bind(window);
+  window.fetch = async (url, opt = {}) => {
+    const u = new URL(String(url), location.origin);
+    if (u.pathname === "/api/translate") return real(API + u.pathname, opt);
+    if (!u.pathname.startsWith("/api/")) return real(url, opt);
+    const p = u.pathname.replace("/api/", "");
+    let body = {}; try { body = typeof opt.body === "string" ? JSON.parse(opt.body) : {}; } catch {}
+    await new Promise(r => setTimeout(r, 350));
+    if (p === "roo") return real(API + u.pathname, { ...opt, body: JSON.stringify({ ...body, t: "demo" }) });
+    if (p === "session") return new Response(JSON.stringify(S), { headers: { "content-type": "application/json" } });
+    if (p === "start") return new Response(JSON.stringify({ link: (GH ? location.pathname : "/d/demo") + location.search }), { headers: { "content-type": "application/json" } });
+    if (p === "upload") { const item = opt.body && opt.body.get ? String(opt.body.get("item")) : ""; done(item === "livescan_receipt" ? "fingerprinting" : item); return ok(); }
+    if (p === "chri") { done("chri"); return ok(); }
+    if (p === "handbook") { done("handbook"); return ok(); }
+    if (p === "sign") { done("car_insurance"); return ok(); }
+    if (p === "letter") { done("education"); return ok(); }
+    if (p === "visit") { if (typeof body.reminders === "boolean") S.reminders = body.reminders; else if (body.date) S.homeVisitDate = body.date; return ok(); }
+    return ok();
+  };
+  const bar = document.createElement("div");
+  bar.setAttribute("data-notr", "");
+  bar.style.cssText = "position:sticky;top:0;z-index:80;background:#1c1c1b;color:#fff;font:13px/1.3 system-ui,sans-serif;padding:8px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap";
+  bar.innerHTML = `<b style="color:#ef5d5c">DEMO</b><span>Nothing is saved or texted.</span><select id="demosc" style="flex:1;min-width:160px;font:inherit;padding:4px;border-radius:8px">${Object.entries(SC).map(([k, v]) => `<option value="${k}" ${k === sc ? "selected" : ""}>${v.label}</option>`).join("")}</select><a href="${HOME}?s=${sc}" style="color:#fff">Restart</a>`;
+  document.addEventListener("DOMContentLoaded", () => {
+    document.body.prepend(bar);
+    document.getElementById("demosc").onchange = e => { location.href = HOME + "?s=" + e.target.value; };
+  });
+})();
+</script>
+<script>
+(() => {
+  // ---------- content ----------
+  const ITEMS = {
+    fingerprinting: {
+      title: "Fingerprint background check",
+      short: "LiveScan receipt",
+      why: "Illinois requires a fingerprint background check. Take your LiveScan Request form to a LiveScan location (about 15 minutes), then upload the receipt they give you. That's all you need to do. Your results go straight from the state to Paid.care.",
+      upload: {
+        label: "Take a photo of my LiveScan receipt",
+        good: "The receipt from your fingerprint appointment, with your name readable. Don't send your results. The state sends them to us.",
+      },
+      extra: [
+        { action: "booked", label: "I have an appointment booked", askDate: true,
+          after: "Great! After your appointment, come back to this link and upload your LiveScan receipt." },
+      ],
+      help: {
+        label: "I haven't been fingerprinted yet",
+        text: "No problem. It takes about 15 minutes at a LiveScan location near you — just bring your LiveScan Request form. Call us and we'll help you get booked (or send you a new form).",
+      },
+    },
+    education: {
+      title: "Proof of education or work experience",
+      short: "proof of education or work experience",
+      why: "The state needs to see a high school diploma/GED, or caregiving work experience.",
+      upload: {
+        label: "Take a photo of my document",
+        good: "Any ONE of these: high school diploma, GED, college degree or transcript, or a letter from a past employer showing caregiving experience.",
+      },
+      help: {
+        label: "I don't have any of these",
+        text: "That's okay, there are usually alternatives. Call us and we'll figure out the simplest option with you.",
+      },
+    },
+    car_insurance: {
+      title: "Car insurance card",
+      short: "car insurance card",
+      why: "If you'll drive the person you care for, we need your current insurance card on file. If you don't drive, you can sign our non-driver acknowledgment instead — right here, no printing.",
+      upload: {
+        label: "Take a photo of my insurance card",
+        good: "Your current card showing your name and the expiration date. Front side is enough. A screenshot from your insurance app works too.",
+      },
+      exp: "When does your insurance expire? (it's on the card)",
+      sign: { label: "I don't drive — sign the non-driver form" },
+      help: {
+        label: "I drive but can't find my card",
+        text: "Most insurers show your card in their app or on your account page — a screenshot works. Still stuck? Call us.",
+      },
+    },
+    chri: {
+      title: "Application & background check form",
+      short: "Application/CHRI",
+      why: "",
+      help: { label: "", text: "" },
+    },
+    handbook: {
+      title: "Caregiver Handbook",
+      short: "signed Caregiver Handbook",
+      why: "Please read your Caregiver Handbook. It explains your role, daily notes, EVV clock-in and what to report. Then answer one flu-shot question and sign below.",
+      help: { label: "I have questions about the handbook", text: "Call us and we'll walk you through anything in it." },
+    },
+    tb_test: {
+      title: "TB test result",
+      short: "TB test result",
+      why: "Indiana requires a TB (tuberculosis) test for caregivers. Send us the result paper from the clinic.",
+      upload: {
+        label: "Take a photo of my TB result",
+        good: "The result paper or printout from the clinic showing your name, the date, and the result. A photo of the paper or a screenshot from a patient portal both work.",
+      },
+      extra: [
+        { action: "booked", label: "My TB test is scheduled", askDate: true,
+          after: "We'll watch for it. Come back to this link to send the result when you have it." },
+      ],
+      help: {
+        label: "I haven't had my TB test yet",
+        text: "Most pharmacies and urgent cares do them, and results take 2–3 days. Call us and we'll help you get it scheduled.",
+      },
+    },
+    id: {
+      title: "ID or driver's license",
+      short: "ID or driver's license",
+      why: "We need a current government photo ID on file.",
+      upload: {
+        label: "Take a photo of my ID",
+        good: "Your driver's license, state ID, or passport. Front side, flat on a table, with all four corners in the photo and the text readable.",
+      },
+      exp: "When does your ID expire?",
+      help: {
+        label: "I don't have an ID handy",
+        text: "Call us and we'll figure out the simplest option with you.",
+      },
+    },
+    cpr: {
+      title: "CPR certification",
+      short: "CPR certification",
+      why: "Indiana caregivers need current CPR certification from the American Red Cross or the American Heart Association. It must include an in-person skills session — an online class plus in-person session is perfect. Online-only CPR can't be accepted.",
+      upload: {
+        label: "Take a photo of my CPR card",
+        good: "Your American Red Cross or American Heart Association CPR card or certificate, showing your name and the expiration date. A screenshot of the digital certificate works too.",
+      },
+      exp: "When does your CPR certification expire?",
+      extra: [
+        { action: "booked", label: "My CPR class is scheduled", askDate: true,
+          after: "Perfect. Come back to this link to send the certificate when you finish." },
+      ],
+      help: {
+        label: "I'm not CPR certified yet",
+        text: "No problem. It has to be an American Red Cross or American Heart Association class with an in-person skills session (online class + in-person session). Call us and we'll send you an approved class and help you get signed up.",
+      },
+    },
+    care_courses: {
+      title: "Care Courses (online training)",
+      short: "Care Courses",
+      why: "A short required online training. We've already signed you up — the link to your course is in the email we sent you from Paid.care.",
+      task: {
+        good: "Search your email for \"Care Courses\" and open the link. Finish all the lessons. You don't need to send us anything — we pull your completion report for you.",
+        done: { action: "done", label: "I finished my Care Courses",
+          after: "We'll grab your completion report from Care Courses and add it to your file. Nothing else to do here." },
+        resend: { action: "resend", label: "I can't find the email", after: "will resend your Care Courses link today." },
+      },
+      help: {
+        label: "I'm stuck on the course",
+        text: "Call us and we'll walk you through it.",
+      },
+    },
+  };
+  const ORDER = { IL: ["chri", "id", "fingerprinting", "education", "car_insurance", "care_courses", "handbook"], IN: ["tb_test", "id", "car_insurance", "cpr", "care_courses"] };
+  const PHONES = { IL: "312-241-1839", IN: "812-269-5799" };
+  const phoneFor = () => PHONES[(session && session.state) || "IL"];
+  const CALL_HREF = () => `tel:+1${phoneFor().replace(/\D/g, "")}`;
+  const CALLX = () => `<a href="${CALL_HREF()}" style="color:var(--coral-text);font-weight:700;text-decoration:none">${phoneFor()}</a>`;
+  const CALL = '<a href="tel:+13122411839" style="color:var(--coral-text);font-weight:700;text-decoration:none">312-241-1839</a>'; // front door only (no state yet)
+
+  // ---------- state ----------
+  const app = document.getElementById("app");
+  const STAFFK = new URLSearchParams(location.search).get("k") || "";
+  const token = (location.pathname.match(/^\/d\/([^/]+)/) || [])[1] || new URLSearchParams(location.search).get("t") || (window.PC_DEMO ? "demo" : "");
+  const letterLink = (location.pathname.match(/^\/l\/([^/]+)/) || [])[1] || "";
+  let session = null, queue = [], idx = 0;
+  // Fresh sessions from upload/sign endpoints don't carry the Letter-of-Experience link token; keep it.
+  const keepSession = ns => { if (session && !ns.letterToken) ns.letterToken = session.letterToken; session = ns; };
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const ROO = '<svg aria-hidden="true"><use href="#roo"/></svg>';
+  const ICON_CAM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>';
+  const ICON_PHOTOS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>';
+  const ICON_PHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
+  const ICON_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+  const rooTip = (title, text) => `<div class="roo-tip">${face()}<div class="tip"><b>${ob() && photo() ? ob() + "'s tip" : esc(title)}</b>${esc(text)}</div></div>`;
+  const ob = () => session && session.onboarderFirst ? esc(session.onboarderFirst) : null;
+  // Onboarder photos. Illinois three are bundled; the rest are pulled from paidcare.app / paid.care so they stay in sync with the dashboards.
+  const PHOTOS = {
+    kirsten: "onboarders/kirsten.png", toni: "onboarders/toni.png", liz: "onboarders/liz.png", yojeilys: "onboarders/liz.png",
+    korey: "https://paidcare.app/team/korey.jpg", nickie: "https://paidcare.app/team/nickie.jpg",
+    kelli: "https://paidcare.app/team/kelli.jpg", alma: "https://paidcare.app/team/alma.jpg",
+    lacy: "https://images.squarespace-cdn.com/content/v1/6475f9b5e550ac20b158f932/317616dc-f664-4d19-9e9a-c5af4d67dd8c/Headshot+Lacy.jpeg?format=500w",
+    ashton: "https://images.squarespace-cdn.com/content/v1/6475f9b5e550ac20b158f932/20138197-8279-425f-bd32-25caa0a7cf15/Ashton+Headshot.jpeg?format=500w",
+    jamie: "onboarders/jamie.png",
+  };
+  const photo = () => session && session.onboarderFirst ? PHOTOS[session.onboarderFirst.toLowerCase()] : null;
+  // The guide's face: the assigned onboarder when we have her photo, otherwise Roo.
+  const face = () => photo() ? `<img class="avatar" src="${photo()}" alt="${ob()}" onerror="this.outerHTML='${ROO.replace(/"/g, "&quot;")}'">` : ROO;
+
+  // ---------- Roo helper (bottom corner) ----------
+  const helper = document.getElementById("roo-helper");
+  let sayTimer = null;
+  function roo(mode, text, ms = 2600) {
+    helper.classList.remove("hop", "cheer", "talk"); void helper.offsetWidth;
+    if (mode) helper.classList.add(mode);
+    if (text) { helper.querySelector(".say").textContent = text; helper.classList.add("talk"); clearTimeout(sayTimer); sayTimer = setTimeout(() => helper.classList.remove("talk"), ms); }
+  }
+
+  // Universal front door (paidcare.app/docs): phone number on file -> straight to the checklist.
+  function frontDoor() {
+    render(`
+      <div class="card">
+        <div class="hero">${ROO}<div class="bubble">Hi! Let's finish your file.</div></div>
+        <h1>Send us your documents</h1>
+        <p class="muted">Enter the phone number we have on file. We'll open your checklist — no account, no password.</p>
+        <input type="tel" id="phone" inputmode="numeric" autocomplete="tel" placeholder="(312) 555-0100" style="font-size:22px;letter-spacing:.02em">
+        <div id="status"></div>
+        <button class="btn primary" id="send">Open my checklist</button>
+        <p class="small muted" style="margin-top:14px">Already have your link from a text? Just tap it. Need help? ${CALL}.</p>
+        <a href="https://docs.paid.care/how" style="display:block;text-align:center;margin-top:12px;color:var(--coral-text);font-weight:700">▶ Watch how it works (45 sec)</a>
+      </div>`);
+    const input = document.getElementById("phone");
+    input.oninput = () => { const d = input.value.replace(/\D/g, "").slice(0, 10); input.value = d.length > 6 ? `(${d.slice(0,3)}) ${d.slice(3,6)}-${d.slice(6)}` : d.length > 3 ? `(${d.slice(0,3)}) ${d.slice(3)}` : d; };
+    input.onkeydown = e => { if (e.key === "Enter") document.getElementById("send").click(); };
+    document.getElementById("send").onclick = async () => {
+      const digits = input.value.replace(/\D/g, "");
+      const status = document.getElementById("status");
+      if (digits.length !== 10) { status.innerHTML = `<div class="error">Please enter a 10-digit phone number.</div>`; return; }
+      const btn = document.getElementById("send"); btn.disabled = true; btn.textContent = "One sec…";
+      try {
+        const r = await fetch("/api/start", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ phone: digits }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || "sms_failed");
+        if (j.link) { location.href = j.link; return; }
+        if (j.ref) return codeScreen(j.ref, j.mask, frontDoor);
+        status.innerHTML = `<div class="error">We couldn't find <b>${esc(input.value)}</b>. Try the number you gave us when you signed up, or call ${CALL} and we'll help.</div>`;
+        btn.disabled = false; btn.textContent = "Open my checklist";
+      } catch (e) {
+        status.innerHTML = `<div class="error">${SMS_ERR[e.message] || "Something went wrong."} Please try again or call ${CALL}.</div>`;
+        btn.disabled = false; btn.textContent = "Open my checklist";
+      }
+    };
+  }
+
+  // ---------- Text-message verification (before anything private is shown) ----------
+  const SMS_ERR = {
+    sms_unavailable: "We can't text codes right now.",
+    sms_failed: "We couldn't send the text.",
+    wait: "We just sent a code — give it a minute before asking for another.",
+    too_many: "Too many codes requested. Please wait an hour or call us.",
+    no_phone: "We don't have a mobile number on file for you.",
+  };
+  function verifyIntro(mask) {
+    render(`
+      <div class="card">
+        <div class="hero">${ROO}<div class="bubble">Quick security check!</div></div>
+        <h1>Let's make sure it's you</h1>
+        <p class="muted">Your file has private information, so we'll text a 6-digit code to ${mask ? `<b>${esc(mask)}</b>, the number on your file` : "the number on your file"}. You'll only do this once on this phone.</p>
+        <div id="status"></div>
+        <button class="btn primary" id="sendcode">Text me my code</button>
+        <p class="small muted" style="margin-top:14px">Not your number anymore? Call ${CALL}.</p>
+      </div>`);
+    document.getElementById("sendcode").onclick = async () => {
+      const btn = document.getElementById("sendcode"), status = document.getElementById("status");
+      btn.disabled = true; btn.textContent = "Sending…";
+      try {
+        const r = await fetch("/api/verify", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || "sms_failed");
+        codeScreen(j.ref, j.mask || mask, () => verifyIntro(mask));
+      } catch (e) {
+        status.innerHTML = `<div class="error">${SMS_ERR[e.message] || SMS_ERR.sms_failed} Please call ${CALL}.</div>`;
+        btn.disabled = false; btn.textContent = "Text me my code";
+      }
+    };
+  }
+  function codeScreen(ref, mask, resend) {
+    render(`
+      ${BACK}
+      <div class="card">
+        <div class="hero">${ROO}<div class="bubble">Check your texts!</div></div>
+        <h1>Enter your code</h1>
+        <p class="muted">We texted a 6-digit code to <b>${esc(mask || "your phone")}</b>. It works for 10 minutes.</p>
+        <input type="tel" id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" style="font-size:28px;letter-spacing:.4em;text-align:center">
+        <div id="status"></div>
+        <button class="btn primary" id="go">Continue</button>
+        <button type="button" class="linkbtn" id="again">Text me a new code</button>
+      </div>`);
+    const input = document.getElementById("code"); input.focus();
+    const go = async () => {
+      const code = input.value.replace(/\D/g, ""), status = document.getElementById("status");
+      if (code.length !== 6) { status.innerHTML = `<div class="error">Enter the 6 digits from the text.</div>`; return; }
+      const btn = document.getElementById("go"); btn.disabled = true; btn.textContent = "Checking…";
+      try {
+        const r = await fetch("/api/verify", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ref, code }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || "bad_code");
+        if (token) return load();
+        location.href = j.link;
+      } catch {
+        status.innerHTML = `<div class="error">That code didn't work. Check the text and try again, or tap "Text me a new code".</div>`;
+        btn.disabled = false; btn.textContent = "Continue";
+      }
+    };
+    input.oninput = () => { if (input.value.replace(/\D/g, "").length === 6) go(); };
+    input.onkeydown = e => { if (e.key === "Enter") go(); };
+    document.getElementById("go").onclick = go;
+    document.getElementById("again").onclick = resend;
+    document.getElementById("back").onclick = resend;
+  }
+
+  async function load() {
+    if (letterLink) return loadLetterOnly();
+    if (!token) return frontDoor();
+    try {
+      const r = await fetch(`/api/session?t=${encodeURIComponent(token)}${STAFFK ? `&k=${encodeURIComponent(STAFFK)}` : ""}`);
+      if (r.status === 401) { const j = await r.json().catch(() => ({})); return verifyIntro(j.mask); }
+      if (!r.ok) throw new Error((await r.json().catch(()=>({}))).error || r.status);
+      session = await r.json();
+      document.querySelectorAll('header .call, footer a').forEach(a => { a.href = CALL_HREF(); if (a.closest("footer")) a.textContent = phoneFor(); });
+      // Logo goes back to this family's own checklist (not the marketing site).
+      const brand = document.querySelector("header .brand");
+      if (brand) brand.href = `/d/${encodeURIComponent(token)}`;
+      queue = (ORDER[session.state] || ORDER.IL).filter(k => { const si = session.items.find(i => i.key === k); return si && !si.done && (!session.gated || k === "chri" || k === "id"); });
+      idx = 0;
+      welcome();
+    } catch (e) {
+      render(`<div class="card"><div class="hero">${ROO}<div class="bubble">Hmm, that didn't work.</div></div><h1>We couldn't open your checklist</h1><p class="muted">${e.message === "bad_link" ? "This link doesn't look right. Please open the exact link from your text message." : "Something went wrong on our end."}</p><a class="btn primary" href="tel:+13122411839">Call 312-241-1839</a><a class="btn ghost" href="index.html">Try with my phone number</a></div>`);
+    }
+  }
+
+  // Quiet "‹ Back" text link (not another big button) shown above the progress bar.
+  const BACK = `<button type="button" class="back" id="back" aria-label="Go back">‹ Back</button>`;
+  function goBack() { if (idx > 0) { idx--; step(); } else { welcome(); } }
+
+  function dots() {
+    const total = queue.length + 1;
+    return `<div class="dots">${Array.from({length: total}, (_, i) => `<i class="${i < idx ? "done" : i === idx ? "on" : ""}"></i>`).join("")}</div>`;
+  }
+  // Every screen with a "‹ Back" link gets a sensible default (re-show the current step); screens override it.
+  function render(html) {
+    app.innerHTML = html; window.scrollTo(0, 0); helper.classList.remove("hidden");
+    const b = document.getElementById("back"); if (b) b.onclick = () => (queue.length ? step() : welcome());
+  }
+
+  // Done document items the caregiver can add another file to (fix a bad photo, add a back side, etc.).
+  const reuploadable = () => session.items.filter(i => i.done && ITEMS[i.key] && ITEMS[i.key].upload && !ITEMS[i.key].task && i.key !== "chri" && i.key !== "handbook");
+  function addAnother(key) { queue = queue.filter(k => k !== key); queue.splice(Math.min(idx, queue.length), 0, key); step(); }
+  function wireAddAnother() { app.querySelectorAll("[data-again]").forEach(b => b.onclick = e => { e.preventDefault(); addAnother(b.dataset.again); }); }
+  const againLink = key => ` <a href="#" class="small" data-again="${key}" style="color:var(--coral-text);font-weight:700;white-space:nowrap">Add or update</a>`;
+
+  function welcome() {
+    const name = esc(session.firstName), o = ob();
+    if (!queue.length) return finished();
+    if (queue[0] === "chri") return chriWelcome();
+    const list = session.items.filter(i => !(i.key === "care_courses" && session.hspEligible) && (!session.gated || i.key === "chri" || i.key === "id")).map(i =>
+      `<li class="${i.done ? "done" : ""}"><span class="ic">${i.done ? "✓" : "!"}</span><span>${esc(ITEMS[i.key].title)}${i.done ? ` <span class="muted small">— ${i.via === "non_driver_form" ? "non-driver form signed" : "received"}</span>${reuploadable().some(r => r.key === i.key) ? againLink(i.key) : ""}` : ""}</span></li>`).join("");
+    render(`
+      <div class="card">
+        <div class="hero">${face()}<div class="bubble">${o ? `${o} here — ` : ""}you're almost there, ${name}!</div></div>
+        <h1>${queue.length === 1 ? "One step" : queue.length + " steps"} from done.</h1>
+        <p class="muted">Here's what we still need to finish your file. A couple of minutes from your phone.</p>
+        <ul class="checks">${list}</ul>
+        <button class="btn primary" id="start">Let's do it</button>
+        <a class="linkbtn" href="https://docs.paid.care/how" style="display:block;text-align:center;margin:10px 0 0;color:var(--coral-text);font-weight:700">▶ Watch how it works (45 sec)</a>
+        <p class="small muted" style="margin-top:14px">Rather talk to a person? ${o ? o + " is at" : "Call"} ${CALLX()}.</p>
+      </div>`);
+    document.getElementById("start").onclick = () => step();
+    wireAddAnother();
+    roo("hop", `Hi ${name}! I'm Roo. I'll hop along with you.`, 3200);
+  }
+
+  const CHEERS = ["Let's go!", "You've got this.", "Almost there!", "Last one!"];
+  function step() {
+    if (idx >= queue.length) return finished();
+    const key = queue[idx], it = ITEMS[key];
+    if (idx > 0) roo("hop", queue.length - idx === 1 ? "Last one!" : CHEERS[Math.min(idx, CHEERS.length - 2)], 2200);
+    if (key === "handbook") return handbookStep(key, it);
+    if (key === "chri") return chriWelcome();
+    if (it.task) return taskStep(key, it);
+    const extras = (it.extra || []).map((x, i) => `<button class="btn secondary" data-extra="${i}">${esc(x.label)}</button>`).join("");
+    render(`
+      ${BACK}${dots()}
+      <div class="card">
+        <div class="kicker">Step ${idx + 1} of ${queue.length}</div>
+        <h2>${esc(it.title)}</h2>
+        <p class="muted">${esc(it.why)}</p>
+        ${key === "fingerprinting" ? liveScanBlock() : ""}
+        ${rooTip("What works", it.upload.good)}
+        <div id="status"></div>
+        ${(() => { const others = queue.slice(idx + 1).filter(k => ITEMS[k] && ITEMS[k].upload && !ITEMS[k].task); return others.length ? `<p class="small muted" id="swap" style="margin:2px 0 10px">This step is only for your <b>${esc(it.short || it.title)}</b>. Sending something else? ${others.map(k => `<a href="#" data-swap="${k}" style="color:var(--coral-text);font-weight:700;white-space:nowrap">${esc(ITEMS[k].title)}</a>`).join(" · ")}</p>` : ""; })()}
+        <div id="pick">
+          <label class="btn primary">${ICON_CAM}<span>${esc(it.upload.label)}</span>
+            <input type="file" id="file" accept="image/*" capture="environment">
+          </label>
+          <label class="btn secondary">${ICON_PHOTOS}<span>Choose from my photos or files</span>
+            <input type="file" id="file2" accept="image/*,application/pdf,.heic,.heif">
+          </label>
+        </div>
+        ${extras}
+        ${it.sign ? `<button class="btn secondary" id="sign">${esc(it.sign.label)}</button>` : ""}
+        <div class="help">
+          <button class="btn ghost" id="help">${esc(it.help.label)}</button>
+          <button class="btn ghost" id="skip" style="margin-top:8px">Skip for now</button>
+        </div>
+      </div>`);
+    document.getElementById("back").onclick = goBack;
+    if (it.sign) document.getElementById("sign").onclick = () => signScreen(key);
+    document.getElementById("file").onchange = e => upload(key, e.target.files[0]);
+    document.getElementById("file2").onchange = e => upload(key, e.target.files[0]);
+    document.getElementById("skip").onclick = () => { idx++; step(); };
+    document.getElementById("help").onclick = () => helpScreen(key);
+    wireLiveScan();
+    const rc = document.getElementById("rcpt"); if (rc) rc.onchange = e => uploadReceipt(e.target.files[0]);
+    app.querySelectorAll("[data-swap]").forEach(a => a.onclick = e => { e.preventDefault(); const k = a.dataset.swap; queue = queue.filter(x => x !== k); queue.splice(idx, 0, k); step(); });
+    app.querySelectorAll("[data-extra]").forEach(b => b.onclick = () => extraScreen(key, it.extra[+b.dataset.extra]));
+  }
+
+  // ---------- Illinois Application + CHRI (first, before anything else) ----------
+  // While it isn't done, it's the ONLY thing the caregiver sees. Answers stay in memory on the phone until
+  // they sign; the server writes them onto Paid.care's PDF and files it in HubSpot. Nothing is stored here.
+  let ca = null, caPage = 0;
+  // Saved progress (JR/Taylor 2026-11-24): answers are saved after every page — on the server (so it works on any
+  // phone, and an onboarder can fill it out for them) and on this phone as a backup. Never the SSN or signature.
+  // Onboarder mode: ?k=<their review key> (opened from the review panel). They fill it in; the caregiver adds the
+  // SSN and signs.
+  const isStaff = () => !!(STAFFK && session && session.staff) || (STAFFK && token.startsWith("demo"));
+  const LSKEY = () => "pcDraft_" + token;
+  const stripDraft = a => { const o = {}; for (const [k2, v] of Object.entries(a || {})) if (typeof v === "string" && !["ssn", "_dobRaw"].includes(k2)) o[k2] = v; return o; };
+  function saveDraft(extra = {}) {
+    if (!ca) return Promise.resolve();
+    const answers = stripDraft(ca);
+    try { localStorage.setItem(LSKEY(), JSON.stringify({ answers, page: caPage, at: Date.now() })); } catch {}
+    return fetch("/api/draft", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token, answers, page: caPage, ...(isStaff() ? { k: STAFFK } : {}), ...extra }) }).catch(() => {});
+  }
+  function localDraft() { try { const d = JSON.parse(localStorage.getItem(LSKEY()) || "null"); return d && d.answers ? d : null; } catch { return null; } }
+  // Where to pick up: the first page that still has an empty box (the SSN is never saved, so the caregiver
+  // lands on that page if everything before it is done); otherwise straight to Review and sign.
+  function resumePage() {
+    for (let i = 0; i < CA_PAGES.length; i++) {
+      const pg = CA_PAGES[i];
+      if (pg.idUpload) continue;
+      if (pg.fields.some(f => (!f.when || f.when(ca)) && !ca[f.k] && !(isStaff() && f.k === "ssn"))) return i;
+    }
+    return CA_PAGES.length;
+  }
+  const YNO = [["yes", "Yes"], ["no", "No"]];
+  const CA_PAGES = [
+    { key: "about", title: "About you", sub: "Exactly as it appears on your ID.", fields: [
+      { k: "first", label: "First name" }, { k: "middle", label: "Full middle name", ph: "Type None if you don't have one" },
+      { k: "last", label: "Last name" }, { k: "otherNames", label: "Other names you've used", ph: "Maiden name, nicknames — or None" },
+      { k: "dob", label: "Date of birth", type: "date" }, { k: "sex", label: "Sex", type: "choice", opts: [["M", "Male"], ["F", "Female"]] } ] },
+    // ID photo in the middle of the application (JR 2026-11-12) — filed right away as the "ID / driver's license" item.
+    { key: "idphoto", idUpload: true, title: "A photo of your ID", sub: "Your driver's license, state ID or passport. Front side, flat on a table, all four corners in the photo.", fields: [] },
+    { key: "address", title: "Where you live", sub: "Your current mailing address.", fields: [
+      { k: "address", label: "Street address", ac: "street-address" }, { k: "city", label: "City", ac: "address-level2" },
+      { k: "state", label: "State", ph: "IL", ac: "address-level1", max: 2 }, { k: "zip", label: "ZIP code", mode: "numeric", ac: "postal-code", max: 5 },
+      { k: "idSame", label: "Is this the same address that's on your ID?", type: "choice", opts: YNO },
+      { k: "idExplain", label: "Why is it different?", ph: "For example: I moved in with my mom to care for her", when: c => c.idSame === "no" },
+      { k: "statesLived", label: "States you've lived in", ph: "For example: Illinois, Indiana" } ] },
+    { key: "contact", title: "How to reach you", sub: "", fields: [
+      { k: "phone", label: "Phone", type: "tel" }, { k: "email", label: "Email", type: "email", ac: "email" },
+      { k: "dateAvailable", label: "When can you start?", type: "date" } ] },
+    { key: "details", title: "A few more details", sub: "The state asks for these to confirm who you are.", fields: [
+      { k: "ssn", label: "Social Security number", mode: "numeric", ac: "off", max: 11, ph: "123-45-6789" },
+      { k: "birthPlace", label: "Place of birth", ph: "City and state (or country)" },
+      { k: "race", label: "Race (for identification only)", type: "select", opts: [["A", "Asian or Pacific Islander"], ["B", "Black or African American"], ["H", "Hispanic or Latino"], ["I", "American Indian or Alaskan Native"], ["W", "White / Caucasian"], ["U", "Other / mixed / prefer not to say"]] },
+      { k: "height", label: "Height", type: "height" }, { k: "weight", label: "Weight (lbs)", mode: "numeric", max: 3 },
+      { k: "hair", label: "Hair color", type: "select", opts: ["Black", "Brown", "Blonde", "Red", "Gray", "White", "Bald", "Other"].map(x => [x, x]) },
+      { k: "eye", label: "Eye color", type: "select", opts: ["Brown", "Blue", "Green", "Hazel", "Gray", "Black", "Other"].map(x => [x, x]) } ] },
+    { title: "A few yes/no questions", sub: "We've pre-selected the most common answers — tap the other choice if it applies to you. Answer honestly: a past record doesn't automatically disqualify you, but leaving it off can.", fields: [
+      { k: "citizen", label: "Are you a citizen of the United States?", type: "choice", opts: YNO },
+      { k: "felony", label: "Have you ever been convicted of a felony?", type: "choice", opts: YNO },
+      { k: "conviction", label: "Have you ever been convicted of any criminal offense other than a minor traffic violation? (Don't include expunged or sealed records.)", type: "choice", opts: YNO },
+      { k: "convictionDetails", label: "Give details of each offense and the state", type: "area", when: c => c.conviction === "yes" },
+      { k: "abuse", label: "Have you ever had an administrative finding of abuse, neglect or theft?", type: "choice", opts: YNO },
+      { k: "abuseDetails", label: "Give full details and the state", type: "area", when: c => c.abuse === "yes" } ] },
+    { title: "Education", sub: "", fields: [
+      { k: "hsName", label: "High school or GED — school name" }, { k: "hsGrad", label: "Did you graduate (or get your GED)?", type: "choice", opts: YNO },
+      { k: "otherTraining", label: "Other training or college", ph: "Or None" }, { k: "degree", label: "Degree or license", ph: "CNA, associate's… or None" } ] },
+    { title: "Your most recent job", sub: "Never worked outside the home? Type None in each box.", fields: [
+      { k: "empCompany", label: "Company" }, { k: "empTitle", label: "Job title" },
+      { k: "empResp", label: "What you did there" }, { k: "empReason", label: "Why you left" } ] },
+  ];
+
+  // "Save Paid.care as a contact" — opens a contact card (312-241-1839) the phone offers to add to Contacts.
+  const SAVE_CONTACT = () => `<a class="btn secondary" href="paidcare.vcf" id="savecontact">${ICON_PHONE}<span>Save Paid.care to my contacts</span></a><p class="small muted" style="margin:-4px 0 10px">So you know it's us when we call or text from 312-241-1839.</p>`;
+
+  function chriWelcome() {
+    const name = esc(session.firstName), o = ob();
+    const sd = session.draft, ld = localDraft();
+    const saved = (sd && sd.answers) || (ld && ld.answers) || null;
+    if (isStaff()) return staffIntro(saved);
+    if (saved) {
+      const byStaff = sd && sd.byStaff && sd.ready, who = byStaff ? esc((sd.by || "Your onboarder").split(" ")[0]) : "";
+      render(`
+        <div class="card">
+          <div class="hero">${face()}<div class="bubble">Welcome back, ${name}!</div></div>
+          <h1>${byStaff ? `${who} filled out your application` : "We saved your answers"}</h1>
+          <p>${byStaff ? `Check that everything looks right, add your Social Security number, and sign. It takes about 2 minutes.` : `Pick up right where you left off. Nothing you typed was lost.`}</p>
+          <button class="btn primary" id="go">${byStaff ? "Check and sign my application" : "Keep going"}</button>
+          <button class="btn ghost" id="restart" style="margin-top:6px">Start over</button>
+          <p class="small muted" style="margin-top:14px">Questions? ${o ? o + " is at" : "Call"} ${CALLX()}.</p>
+        </div>`);
+      roo("hop", "Welcome back!", 2400);
+      document.getElementById("go").onclick = () => { startCa(saved); caPage = resumePage(); caPage >= CA_PAGES.length ? chriSign() : chriPage(); };
+      document.getElementById("restart").onclick = () => { if (!confirm("Clear your saved answers and start over?")) return; try { localStorage.removeItem(LSKEY()); } catch {} session.draft = null; ca = null; startCa(null); caPage = 0; saveDraft(); chriPage(); };
+      return;
+    }
+    render(`
+      <div class="card">
+        <div class="hero">${face()}<div class="bubble">${o ? `${o} here — ` : ""}welcome, ${name}!</div></div>
+        <h1>Let's get you started</h1>
+        <p>Your first step is your <b>job application</b>. It's all you need to do right now — about 10 minutes from your phone.</p>
+        <div class="refnote">Have your ID handy — you'll snap a photo of it along the way.</div>
+        <button class="btn primary" id="go">Start my application</button>
+        <a class="linkbtn" href="https://docs.paid.care/how" style="display:block;text-align:center;margin:10px 0 0;color:var(--coral-text);font-weight:700">▶ Watch how it works (45 sec)</a>
+        <p class="small muted" style="margin-top:14px">Questions? ${o ? o + " is at" : "Call"} ${CALLX()}.</p>
+      </div>`);
+    roo("hop", `Hi ${name}! Just one thing today.`, 3000);
+    document.getElementById("go").onclick = () => { startCa(null); caPage = 0; chriPage(); };
+  }
+  function startCa(saved) {
+    {
+      if (!ca) {
+        const p = session.prefill || {};
+        // Pre-selected most-common answers (JR 2026-11-12) — the caregiver can change any of them.
+        const DEFAULTS = { citizen: "yes", felony: "no", conviction: "no", abuse: "no", idSame: "yes", hsGrad: "yes",
+          state: "IL", statesLived: "Illinois", otherNames: "None", otherTraining: "None", degree: "None",
+          dateAvailable: new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" }) };
+        const filled = Object.fromEntries(Object.entries(p).filter(([, v]) => v));
+        ca = { ...DEFAULTS, ...filled, signName: [p.first, p.last].filter(Boolean).join(" ") };
+      }
+      if (saved) ca = { ...ca, ...saved };
+    }
+  }
+  // Onboarder mode start screen.
+  function staffIntro(saved) {
+    const name = esc(session.fullName || session.firstName);
+    render(`
+      <div class="card">
+        <div class="kicker">Onboarder mode</div>
+        <h1>Filling out ${name}'s application</h1>
+        <p>Go through it with ${esc(session.firstName)} on the phone. Everything saves as you go. Leave the Social Security number blank if you don't have it. They'll add it and sign on their own phone.</p>
+        ${saved ? `<div class="refnote">Some answers are already saved, so you'll pick up where they left off.</div>` : ""}
+        <button class="btn primary" id="go">${saved ? "Continue the application" : "Start the application"}</button>
+      </div>`);
+    document.getElementById("go").onclick = () => { startCa(saved); caPage = saved ? Math.min(resumePage(), CA_PAGES.length - 1) : 0; chriPage(); };
+  }
+
+  // Birthday: typed as MM/DD/YYYY (slashes added automatically, number keypad) instead of a calendar
+  // where people had to scroll back decades. Stored as YYYY-MM-DD like before.
+  const isoToMdy = v => /^\d{4}-\d{2}-\d{2}$/.test(v || "") ? `${v.slice(5,7)}/${v.slice(8,10)}/${v.slice(0,4)}` : "";
+  const mdyToIso = t => {
+    const m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(String(t || "").trim()); if (!m) return "";
+    const [mo, d, y] = [+m[1], +m[2], +m[3]], dt = new Date(Date.UTC(y, mo - 1, d));
+    if (y < 1900 || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return "";
+    return `${y}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+  };
+  const dobField = (id, iso) => `<input class="field" type="text" id="${id}" inputmode="numeric" autocomplete="bday" placeholder="MM/DD/YYYY" maxlength="10" value="${esc(isoToMdy(iso))}">`;
+  function wireDob(el) {
+    if (!el) return;
+    el.oninput = ev => {
+      const d = el.value.replace(/\D/g, "").slice(0, 8);
+      const del = ev && /delete/i.test(ev.inputType || "");
+      let out = d.length > 4 ? `${d.slice(0,2)}/${d.slice(2,4)}/${d.slice(4)}` : d.length > 2 ? `${d.slice(0,2)}/${d.slice(2)}` : d;
+      if (!del && (d.length === 2 || d.length === 4)) out += "/";
+      el.value = out;
+    };
+  }
+  function caField(f) {
+    const v = ca[f.k] || "", id = `ca_${f.k}`, lbl = `<label class="lbl" for="${id}">${esc(f.label)}</label>`;
+    if (f.type === "choice") return `<div class="lbl">${esc(f.label)}</div><div class="row2" data-choice="${f.k}">${f.opts.map(([val, t]) => `<button type="button" class="btn ${v === val ? "primary" : "secondary"}" data-val="${val}" style="margin:6px 0 10px">${esc(t)}</button>`).join("")}</div>`;
+    if (f.type === "select") return `${lbl}<select class="field" id="${id}"><option value="">Choose…</option>${f.opts.map(([val, t]) => `<option value="${esc(val)}" ${v === val ? "selected" : ""}>${esc(t)}</option>`).join("")}</select>`;
+    if (f.type === "area") return `${lbl}<textarea class="field" id="${id}" rows="3">${esc(v)}</textarea>`;
+    if (f.type === "date" && f.k === "dob") return `${lbl}${dobField(id, v)}`;
+    if (f.type === "date") return `${lbl}<input type="date" id="${id}" value="${esc(v)}">`;
+    if (f.type === "height") { const m = /^(\d)'(\d{1,2})"$/.exec(v) || []; return `<div class="lbl">${esc(f.label)}</div><div class="row2"><select class="field" id="ca_hft"><option value="">Feet</option>${[4,5,6,7].map(n => `<option ${m[1] == n ? "selected" : ""}>${n}</option>`).join("")}</select><select class="field" id="ca_hin"><option value="">Inches</option>${Array.from({length: 12}, (_, n) => `<option ${m[2] == n ? "selected" : ""}>${n}</option>`).join("")}</select></div>`; }
+    return `${lbl}<input class="field" id="${id}" ${f.type === "tel" ? 'type="tel" inputmode="numeric"' : f.type === "email" ? 'type="email"' : ""} ${f.mode ? `inputmode="${f.mode}"` : ""} ${f.max ? `maxlength="${f.max}"` : ""} autocomplete="${f.ac || "on"}" placeholder="${esc(f.ph || "")}" value="${esc(v)}">`;
+  }
+  function caRead() {
+    for (const f of CA_PAGES[caPage].fields) {
+      if (f.type === "choice") continue;
+      if (f.type === "height") { const ft = document.getElementById("ca_hft").value, inch = document.getElementById("ca_hin").value; ca.height = ft && inch !== "" ? `${ft}'${inch}"` : ""; continue; }
+      const el = document.getElementById(`ca_${f.k}`); if (el) ca[f.k] = f.k === "dob" ? mdyToIso(el.value) : el.value.trim();
+      if (f.k === "dob" && el) ca._dobRaw = el.value.trim();
+    }
+  }
+  function chriPage(dir = 1) {
+    const pg = CA_PAGES[caPage], total = CA_PAGES.length + 1;
+    if (pg.idUpload) return idPage(dir);
+    render(`
+      ${BACK}
+      <div class="dots">${Array.from({ length: total }, (_, i) => `<i class="${i < caPage ? "done" : i === caPage ? "on" : ""}"></i>`).join("")}</div>
+      <div class="card">
+        <div class="kicker">${isStaff() ? `Onboarder mode · ${esc(session.firstName)} · ` : ""}Application · ${caPage + 1} of ${total}</div>
+        <h2>${esc(pg.title)}</h2>
+        ${pg.sub ? `<p class="muted small">${esc(pg.sub)}</p>` : ""}
+        ${pg.fields.filter(f => !f.when || f.when(ca)).map(caField).join("")}
+        <div id="status"></div>
+        <button class="btn primary" id="next">Next</button>
+      </div>`);
+    document.getElementById("back").onclick = () => { caRead(); saveDraft(); if (caPage === 0) chriWelcome(); else { caPage--; chriPage(-1); } };
+    app.querySelectorAll("[data-choice]").forEach(row => row.querySelectorAll("button").forEach(b => b.onclick = () => { caRead(); ca[row.dataset.choice] = b.dataset.val; chriPage(); }));
+    wireDob(document.getElementById("ca_dob"));
+    const ssn = document.getElementById("ca_ssn");
+    if (ssn) ssn.oninput = () => { const d = ssn.value.replace(/\D/g, "").slice(0, 9); ssn.value = d.length > 5 ? `${d.slice(0,3)}-${d.slice(3,5)}-${d.slice(5)}` : d.length > 3 ? `${d.slice(0,3)}-${d.slice(3)}` : d; };
+    const tel = document.getElementById("ca_phone");
+    if (tel) tel.oninput = () => { const d = tel.value.replace(/\D/g, "").slice(0, 10); tel.value = d.length > 6 ? `(${d.slice(0,3)}) ${d.slice(3,6)}-${d.slice(6)}` : d.length > 3 ? `(${d.slice(0,3)}) ${d.slice(3)}` : d; };
+    if (tel && ca.phone && /^\d{10}$/.test(ca.phone)) tel.oninput();
+    document.getElementById("next").onclick = () => {
+      caRead();
+      const status = document.getElementById("status");
+      if (pg.key === "about" && ca._dobRaw && !ca.dob) { status.innerHTML = `<div class="error">Please type your date of birth like this: 04/15/1975 (month / day / year).</div>`; return; }
+      const miss = pg.fields.filter(f => (!f.when || f.when(ca)) && !ca[f.k] && !(isStaff() && f.k === "ssn"));
+      if (miss.length) { status.innerHTML = `<div class="error">Please fill in: ${miss.map(f => esc(f.label.replace(/\?.*$/, "?"))).join(", ")}. The state needs every box — type None if something doesn't apply.</div>`; return; }
+      if (pg.key === "about") { const age = (Date.now() - Date.parse(ca.dob + "T12:00:00")) / (365.25 * 864e5); if (!(age >= 18 && age < 110)) { status.innerHTML = `<div class="error">Please check your date of birth — caregivers must be 18 or older.</div>`; return; } }
+      if (pg.key === "address" && (!/^[A-Za-z]{2}$/.test(ca.state) || !/^\d{5}$/.test(ca.zip))) { status.innerHTML = `<div class="error">Please use the 2-letter state (like IL) and a 5-digit ZIP code.</div>`; return; }
+      if (pg.key === "contact" && ca.phone.replace(/\D/g, "").length !== 10) { status.innerHTML = `<div class="error">Please enter a 10-digit phone number.</div>`; return; }
+      if (pg.key === "details" && !(isStaff() && !ca.ssn) && String(ca.ssn || "").replace(/\D/g, "").length !== 9) { status.innerHTML = `<div class="error">Your Social Security number should be 9 digits.</div>`; return; }
+      caPage++;
+      saveDraft();
+      if (caPage >= CA_PAGES.length) chriSign(); else chriPage();
+    };
+  }
+  // The ID page inside the application. Uploads immediately (same as the ID step), then moves on.
+  function idPage(dir) {
+    const total = CA_PAGES.length + 1, pg = CA_PAGES[caPage];
+    const onFile = (session.items.find(i => i.key === "id") || {}).done;
+    if (onFile && !ca.idJustSent) { caPage += dir; if (caPage < 0) return chriWelcome(); return caPage >= CA_PAGES.length ? chriSign() : chriPage(dir); }
+    render(`
+      ${BACK}
+      <div class="dots">${Array.from({ length: total }, (_, i) => `<i class="${i < caPage ? "done" : i === caPage ? "on" : ""}"></i>`).join("")}</div>
+      <div class="card">
+        <div class="kicker">${isStaff() ? `Onboarder mode · ${esc(session.firstName)} · ` : ""}Application · ${caPage + 1} of ${total}</div>
+        <h2>${esc(pg.title)}</h2>
+        <p class="muted small">${esc(pg.sub)}</p>
+        ${ca.idJustSent ? `<div class="success">${ICON_OK}<span>Got your ID — thanks!</span></div><button class="btn primary" id="next">Next</button>` : `
+        <label class="lbl" for="ca_idexp">When does your ID expire? <span class="muted">(optional)</span></label>
+        <input type="date" id="ca_idexp" value="${esc(ca.idExp || "")}">
+        <div id="status"></div>
+        <div id="pick">
+          <label class="btn primary">${ICON_CAM}<span>Take a photo of my ID</span><input type="file" id="idf1" accept="image/*" capture="environment"></label>
+          <label class="btn secondary">${ICON_PHOTOS}<span>Choose from my photos or files</span><input type="file" id="idf2" accept="image/*,application/pdf,.heic,.heif"></label>
+        </div>
+        <button class="btn ghost" id="idlater" style="margin-top:8px">I don't have it with me — add it later</button>`}
+      </div>`);
+    document.getElementById("back").onclick = () => { caPage--; if (caPage < 0) { caPage = 0; return chriWelcome(); } chriPage(-1); };
+    const next = () => { caPage++; caPage >= CA_PAGES.length ? chriSign() : chriPage(1); };
+    if (ca.idJustSent) { document.getElementById("next").onclick = next; return; }
+    document.getElementById("idlater").onclick = next;
+    const send = async file => {
+      if (!file) return;
+      ca.idExp = document.getElementById("ca_idexp").value;
+      const status = document.getElementById("status"), pick = document.getElementById("pick");
+      pick.classList.add("hidden");
+      status.innerHTML = `<div class="preview"><img id="pv" alt=""><div><div class="name">${esc(file.name || "photo")}</div><div class="small muted">Sending…</div></div></div>`;
+      try {
+        const blob = await prepare(file, status);
+        const fd = new FormData();
+        fd.append("t", token); fd.append("item", "id"); fd.append("file", blob, blob.name || file.name || "id.jpg");
+        if (/^\d{4}-\d{2}-\d{2}$/.test(ca.idExp || "")) fd.append("expiration", ca.idExp);
+        const r = await fetch("/api/upload", { method: "POST", body: fd });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || r.status);
+        if (j.session) keepSession(j.session); else { const si = session.items.find(i => i.key === "id"); if (si) si.done = true; }
+        ca.idJustSent = true;
+        roo("cheer", "Got it!", 1800);
+        setTimeout(next, 900);
+      } catch (e) {
+        const msg = { too_large: "That file is too big. Try taking a photo instead.", bad_type: "Please send a photo (JPG/PNG) or a PDF." }[e.message] || "We couldn't save that. Try again, or tap \"add it later\".";
+        status.innerHTML = `<div class="error">${esc(msg)}</div>`; pick.classList.remove("hidden");
+      }
+    };
+    document.getElementById("idf1").onchange = e => send(e.target.files[0]);
+    document.getElementById("idf2").onchange = e => send(e.target.files[0]);
+  }
+
+  function chriSign() {
+    const total = CA_PAGES.length + 1;
+    if (isStaff()) return staffFinish();
+    render(`
+      ${BACK}
+      <div class="dots">${Array.from({ length: total }, (_, i) => `<i class="${i < total - 1 ? "done" : "on"}"></i>`).join("")}</div>
+      <div class="card">
+        <div class="kicker">Application · ${total} of ${total}</div>
+        <h2>Review and sign</h2>
+        <div class="form small">
+          <p><b>Application.</b> I certify that my answers are true and complete to the best of my knowledge. If this application leads to employment, I understand that false or misleading information may result in my release. I authorize Roo Home Care LLC dba Paid Care to conduct a background check and verify all information provided.</p>
+          <p><b>Health Care Worker Background Check (CHRI).</b> I authorize the Illinois Department of Public Health, my current or potential employer and the agencies named in the authorization to request a criminal history records check on me, and the Illinois State Police and FBI to release those records. I certify the above is true and correct and consent to my name appearing on the Health Care Worker Registry with the results of my check.</p>
+          <p><a href="application-chri-il.pdf" target="_blank" rel="noopener" style="color:var(--coral-text);font-weight:700">Read the full forms</a></p>
+        </div>
+        <label class="lbl">Your full legal name</label>
+        <input class="field" id="signname" autocomplete="name" value="${esc(ca.signName || "")}">
+        <label class="lbl">Sign here with your finger</label>
+        <div class="sigwrap"><canvas id="sig"></canvas><button type="button" class="clear" id="sigclear">Clear</button></div>
+        <label class="agree"><input type="checkbox" id="agree"> <span>I agree to everything above, and that this electronic signature is legally binding, the same as signing on paper.</span></label>
+        <div id="status"></div>
+        <button class="btn primary" id="submit">Sign and send my application</button>
+      </div>`);
+    document.getElementById("back").onclick = () => { ca.signName = document.getElementById("signname").value.trim(); caPage = CA_PAGES.length - 1; chriPage(); };
+    const pad = sigPad();
+    document.getElementById("submit").onclick = async () => {
+      const status = document.getElementById("status");
+      ca.signName = document.getElementById("signname").value.trim();
+      if (!ca.signName.includes(" ")) { status.innerHTML = `<div class="error">Please type your first and last name.</div>`; return; }
+      if (!pad.drew()) { status.innerHTML = `<div class="error">Please sign in the box with your finger.</div>`; return; }
+      if (!document.getElementById("agree").checked) { status.innerHTML = `<div class="error">Please tick the box to agree.</div>`; return; }
+      const btn = document.getElementById("submit"); btn.disabled = true; btn.textContent = "Sending…";
+      try {
+        const r = await fetch("/api/chri", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...ca, _dobRaw: undefined, t: token, signature: pad.png(), agree: true }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || r.status);
+        ca = null; // forget the answers on this phone
+        try { localStorage.removeItem(LSKEY()); } catch {} session.draft = null;
+        if (j.session) keepSession(j.session); else { const si = session.items.find(i => i.key === "chri"); if (si) si.done = true; }
+        queue = (ORDER[session.state] || ORDER.IL).filter(k => { const si = session.items.find(i => i.key === k); return si && !si.done && (!session.gated || k === "chri" || k === "id"); }); idx = 0;
+        if (session.state === "IL") return nextVideo();
+        roo("cheer", "You're in!", 2600);
+        render(`<div class="card" style="text-align:center"><div class="celebrate">${ROO}</div><h1>You're officially started!</h1>
+          <p>Your application and background check form are signed and in your file. ${ob() ? ob() + " will" : "We'll"} take it from here.</p>
+          ${queue.length ? `<button class="btn primary" id="next">See what's next</button>` : ""}
+          ${SAVE_CONTACT()}
+          <a class="btn ghost" href="${CALL_HREF()}">Questions? Call ${phoneFor()}</a></div>`);
+        const n = document.getElementById("next"); if (n) n.onclick = welcome;
+      } catch (e) {
+        const m = String(e.message || "");
+        status.innerHTML = `<div class="error">${m.startsWith("missing") || m === "ssn" || m === "dob" || m === "age" || m === "contact" ? "Something in your answers needs a fix — tap Back and check each page." : `We couldn't send your application. Please try again or call ${CALLX()}.`}</div>`;
+        btn.disabled = false; btn.textContent = "Sign and send my application";
+      }
+    };
+  }
+
+  // Onboarder mode, last step: hand it to the caregiver to add their SSN and sign.
+  function staffFinish() {
+    const first = esc(session.firstName);
+    render(`
+      ${BACK}
+      <div class="card">
+        <div class="kicker">Onboarder mode · ${first}</div>
+        <h2>Send it to ${first} to sign</h2>
+        <p>${first} opens their link, checks the answers, adds their Social Security number and signs. Their answers are saved.</p>
+        <label class="agree"><input type="checkbox" id="txt" checked> <span>Text ${first} their link now from 312-241-1839</span></label>
+        <div id="status"></div>
+        <button class="btn primary" id="done">${ICON_OK}<span>Save for ${first} to sign</span></button>
+      </div>`);
+    document.getElementById("back").onclick = () => { caPage = CA_PAGES.length - 1; chriPage(-1); };
+    document.getElementById("done").onclick = async () => {
+      const btn = document.getElementById("done"); btn.disabled = true;
+      try {
+        const r = await saveDraft({ ready: true, notify: document.getElementById("txt").checked });
+        if (!r || !r.ok) throw new Error();
+        const j = await r.json().catch(() => ({}));
+        render(`<div class="card" style="text-align:center"><div class="celebrate">${ROO}</div><h1>Saved for ${first}</h1>
+          <p>${j.texted ? `${first} was texted their link.` : `Ask ${first} to open their Paid.care link (the one from our texts).`} When they open it, they'll see "Check and sign my application" with your answers filled in.</p>
+          <p class="small muted">You can close this tab.</p></div>`);
+      } catch { document.getElementById("status").innerHTML = `<div class="error">That didn't save. Try again.</div>`; btn.disabled = false; }
+    };
+  }
+
+  // Illinois: right after the application + ID, play the 1-minute "what comes next" video. Skip or watch to continue.
+  function nextVideo() {
+    const name = esc(session.firstName || "");
+    render(`
+      <div class="card" style="text-align:center">
+        <div class="kicker">Application sent ✓</div>
+        <h1>Congrats${name ? ", " + name : ""}, we're getting close!</h1>
+        <p>Here's what comes next to start getting you paid…</p>
+        <div style="position:relative;margin:10px auto;width:fit-content;max-width:100%">
+          <video id="nv" src="how-it-works.mp4" poster="how-it-works-poster.jpg" playsinline autoplay preload="auto" controls style="height:min(52vh,560px);width:auto;max-width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block;margin:0 auto"></video>
+          <button type="button" id="nvsound" style="display:none;position:absolute;left:50%;bottom:64px;transform:translateX(-50%);border:0;border-radius:999px;background:#ef5d5c;color:#fff;font-weight:700;font-size:16px;padding:12px 20px;box-shadow:0 6px 18px rgba(0,0,0,.25)">🔊 Tap for sound</button>
+        </div>
+        <button class="btn primary" id="nvnext">Skip video, keep going</button>
+        ${SAVE_CONTACT()}
+      </div>`);
+    const v = document.getElementById("nv"), snd = document.getElementById("nvsound"), nx = document.getElementById("nvnext");
+    let gone = false;
+    const go = () => { if (gone) return; gone = true; try { v.pause(); } catch {} if (queue.length) welcome(); else finished(); };
+    v.play().catch(() => { v.muted = true; snd.style.display = "block"; v.play().catch(() => {}); });
+    snd.onclick = () => { v.muted = false; v.currentTime = 0; v.play().catch(() => {}); snd.style.display = "none"; };
+    v.onvolumechange = () => { if (!v.muted) snd.style.display = "none"; };
+    v.onplay = () => { nx.textContent = "Skip video, keep going"; };
+    v.onended = () => { nx.textContent = "Keep going"; setTimeout(go, 1500); };
+    nx.onclick = go;
+  }
+
+  // Illinois Caregiver Handbook: read it, then sign (stamped onto page 8 of Paid.care's PDF on the server).
+  function handbookStep(key, it) {
+    // CCP (client 60+) is most families; HSP (client under 60) has its own handbook packet.
+    const hsp = !!session.hspEligible;
+    const hb = hsp ? { file: "handbook-hsp.pdf", pages: 10, name: "HSP Caregiver Handbook" } : { file: "handbook-ccp.pdf", pages: 14, name: "CCP Family Home Care Aide & Client Guidebook" };
+    const vax = handbookStep.vax || (handbookStep.vax = { choice: "", reasons: [] });
+    render(`
+      ${BACK}${dots()}
+      <div class="card">
+        <div class="kicker">Step ${idx + 1} of ${queue.length}</div>
+        <h2>${esc(hsp ? "HSP Caregiver Handbook" : it.title)}</h2>
+        <p class="muted">${esc(it.why)}</p>
+        <a class="btn secondary" href="${hb.file}" target="_blank" rel="noopener" id="read">Read the handbook (${hb.pages} pages)</a>
+        <label class="lbl" style="margin-top:12px">Flu shot (for the vaccine form in your handbook)</label>
+        <div id="vax" class="vaxq">
+          <label class="agree"><input type="radio" name="vax" value="intend" ${vax.choice === "intend" ? "checked" : ""}> <span>I plan to get a flu shot</span></label>
+          <label class="agree"><input type="radio" name="vax" value="had" ${vax.choice === "had" ? "checked" : ""}> <span>I already got a flu shot this year</span></label>
+          <div id="vaxhad" class="${vax.choice === "had" ? "" : "hidden"}" style="margin:-4px 0 8px 28px">
+            <input class="field" id="vaxloc" placeholder="Where (e.g. Walgreens)" value="${esc(vax.location || "")}" maxlength="40">
+            <input class="field" id="vaxdate" placeholder="About when (e.g. Oct 2026)" value="${esc(vax.date || "")}" maxlength="20" style="margin-top:6px">
+          </div>
+          <label class="agree"><input type="radio" name="vax" value="decline" ${vax.choice === "decline" ? "checked" : ""}> <span>I don't want a flu shot</span></label>
+          <div id="vaxno" class="${vax.choice === "decline" ? "" : "hidden"}" style="margin:-4px 0 8px 28px">
+            <label class="agree"><input type="checkbox" data-r="belief" ${vax.reasons.includes("belief") ? "checked" : ""}> <span>My religious or personal beliefs</span></label>
+            <label class="agree"><input type="checkbox" data-r="medical" ${vax.reasons.includes("medical") ? "checked" : ""}> <span>A medical reason</span></label>
+            <label class="agree"><input type="checkbox" data-r="other" ${vax.reasons.includes("other") ? "checked" : ""}> <span>Other reason</span></label>
+            <input class="field ${vax.reasons.includes("other") ? "" : "hidden"}" id="vaxother" placeholder="What's the reason?" value="${esc(vax.other || "")}" maxlength="60">
+            <label class="agree"><input type="checkbox" data-r="no_say" ${vax.reasons.includes("no_say") ? "checked" : ""}> <span>I'd rather not say</span></label>
+          </div>
+        </div>
+        <label class="lbl" style="margin-top:12px">Your full legal name</label>
+        <input class="field" id="signname" autocomplete="name" placeholder="First and last name" value="${esc(session.fullName || "")}">
+        <label class="lbl">Sign here with your finger</label>
+        <div class="sigwrap"><canvas id="sig"></canvas><button type="button" class="clear" id="sigclear">Clear</button></div>
+        <label class="agree"><input type="checkbox" id="agree"> <span>I have read the ${esc(hb.name)} and agree to follow it, including the vaccine and marketing acknowledgments in it. This electronic signature is legally binding, the same as signing on paper.</span></label>
+        <div id="status"></div>
+        <button class="btn primary" id="submit">Sign the handbook</button>
+        <div class="help">
+          <a class="btn ghost" href="${CALL_HREF()}">Questions? Call ${phoneFor()}</a>
+          <button class="btn ghost" id="skip" style="margin-top:8px">Skip for now</button>
+        </div>
+      </div>`);
+    document.getElementById("back").onclick = goBack;
+    document.getElementById("skip").onclick = () => { idx++; step(); };
+    const vq = document.getElementById("vax");
+    const readVax = () => {
+      vax.choice = (vq.querySelector('input[name="vax"]:checked') || {}).value || "";
+      vax.location = document.getElementById("vaxloc").value.trim(); vax.date = document.getElementById("vaxdate").value.trim();
+      vax.reasons = [...vq.querySelectorAll("[data-r]:checked")].map(x => x.dataset.r); vax.other = document.getElementById("vaxother").value.trim();
+      document.getElementById("vaxhad").classList.toggle("hidden", vax.choice !== "had");
+      document.getElementById("vaxno").classList.toggle("hidden", vax.choice !== "decline");
+      document.getElementById("vaxother").classList.toggle("hidden", !vax.reasons.includes("other"));
+    };
+    vq.addEventListener("change", readVax);
+    const pad = sigPad();
+    document.getElementById("submit").onclick = async () => {
+      readVax();
+      const status = document.getElementById("status"), name = document.getElementById("signname").value.trim();
+      if (!vax.choice) { status.innerHTML = `<div class="error">Please answer the flu shot question.</div>`; return; }
+      if (vax.choice === "decline" && !vax.reasons.length) { status.innerHTML = `<div class="error">Please pick a reason for not getting a flu shot (or "I'd rather not say").</div>`; return; }
+      if (!name.includes(" ")) { status.innerHTML = `<div class="error">Please type your first and last name.</div>`; return; }
+      if (!pad.drew()) { status.innerHTML = `<div class="error">Please sign in the box with your finger.</div>`; return; }
+      if (!document.getElementById("agree").checked) { status.innerHTML = `<div class="error">Please tick the box to confirm you read it.</div>`; return; }
+      const btn = document.getElementById("submit"); btn.disabled = true; btn.textContent = "Sending…";
+      try {
+        const r = await fetch("/api/handbook", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token, name, signature: pad.png(), agree: true, vax: { choice: vax.choice, location: vax.location, date: vax.date, reasons: vax.reasons, other: vax.other } }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || r.status);
+        if (j.session) keepSession(j.session); else { const si = session.items.find(i => i.key === key); if (si) si.done = true; }
+        roo("cheer", "Signed!", 2400);
+        render(`${BACK}${dots()}<div class="card"><div class="success">${ICON_OK}<span>Handbook signed and saved.</span></div><p>Thanks, ${esc(session.firstName)}! A signed copy is in your file.</p><button class="btn primary" id="next">Next</button></div>`);
+        document.getElementById("next").onclick = () => { idx++; step(); };
+      } catch {
+        status.innerHTML = `<div class="error">We couldn't save your signature. Please try again or call ${CALLX()}.</div>`;
+        btn.disabled = false; btn.textContent = "Sign the handbook";
+      }
+    };
+  }
+
+  // Care Courses: nothing to upload. They finish the course from the emailed link; we pull the certificate.
+  function taskStep(key, it) {
+    const o = ob() || "Your onboarder";
+    render(`
+      ${BACK}${dots()}
+      <div class="card">
+        <div class="kicker">Step ${idx + 1} of ${queue.length}</div>
+        <h2>${esc(it.title)}</h2>
+        <p class="muted">${esc(it.why)}</p>
+        ${rooTip("How it works", it.task.good)}
+        <button class="btn primary" id="done">${ICON_OK}<span>${esc(it.task.done.label)}</span></button>
+        <button class="btn secondary" id="resend">${esc(it.task.resend.label)}</button>
+        <div class="help">
+          <button class="btn ghost" id="help">${esc(it.help.label)}</button>
+          <button class="btn ghost" id="skip" style="margin-top:8px">Skip for now</button>
+        </div>
+      </div>`);
+    document.getElementById("back").onclick = goBack;
+    document.getElementById("skip").onclick = () => { idx++; step(); };
+    document.getElementById("help").onclick = () => helpScreen(key);
+    document.getElementById("done").onclick = async () => {
+      document.getElementById("done").disabled = true;
+      await mark(key, "done", "");
+      const si = session.items.find(i => i.key === key); if (si) si.done = true;
+      roo("cheer", "Way to go!", 2400);
+      render(`${BACK}${dots()}<div class="card"><div class="success">${ICON_OK}<span>Nice work, ${esc(session.firstName)}!</span></div><p>${esc(it.task.done.after)}</p><button class="btn primary" id="next">Next</button></div>`);
+      document.getElementById("next").onclick = () => { idx++; step(); };
+    };
+    document.getElementById("resend").onclick = async () => {
+      document.getElementById("resend").disabled = true;
+      await mark(key, "resend", "");
+      render(`${BACK}${dots()}<div class="card"><div class="success">${ICON_OK}<span>Got it.</span></div><p>${o} ${esc(it.task.resend.after)} Check your inbox (and spam folder) for an email from Paid.care.</p><button class="btn primary" id="next">Next</button></div>`);
+      document.getElementById("next").onclick = () => { idx++; step(); };
+    };
+  }
+
+  async function upload(key, file, expiration) {
+    if (!file) return;
+    const it = ITEMS[key];
+    if (it.exp && expiration === undefined) return askExpiration(key, file);
+    const status = document.getElementById("status");
+    const pick = document.getElementById("pick");
+    pick.classList.add("hidden");
+    status.innerHTML = `<div class="preview"><img id="pv" alt=""><div><div class="name">${esc(file.name || "photo")}</div><div class="small muted">Sending…</div><div class="bar"><i id="bar"></i></div></div></div>`;
+    try {
+      const blob = await prepare(file, status);
+      const fd = new FormData();
+      fd.append("t", token); fd.append("item", key); fd.append("file", blob, blob.name || file.name || "photo.jpg");
+      if (expiration) fd.append("expiration", expiration);
+      const xhr = new XMLHttpRequest();
+      xhr.open("POST", "/api/upload");
+      xhr.upload.onprogress = ev => { if (ev.lengthComputable) document.getElementById("bar").style.width = Math.round(ev.loaded / ev.total * 100) + "%"; };
+      const res = await new Promise((resolve, reject) => {
+        xhr.onload = () => (xhr.status >= 200 && xhr.status < 300) ? resolve(JSON.parse(xhr.responseText)) : reject(new Error((() => { try { return JSON.parse(xhr.responseText).error } catch { return xhr.status } })()));
+        xhr.onerror = () => reject(new Error("network"));
+        xhr.send(fd);
+      });
+      if (res.session) keepSession(res.session);
+      const remaining = queue.length - idx - 1;
+      status.innerHTML = `<div class="success">${ICON_OK}<span>Got it, ${esc(session.firstName)}. ${remaining ? `${remaining} to go.` : "That was the last one!"}</span></div>`;
+      roo("cheer", remaining ? "Nice one!" : "Woohoo!", 2400);
+      setTimeout(() => { idx++; step(); }, 1100);
+    } catch (e) {
+      const msg = { too_large: "That file is too big. Try taking a photo instead of a scan.", bad_type: "Please send a photo (JPG/PNG) or a PDF.", network: "Your connection dropped. Please try again." }[e.message] || "We couldn't save that. Please try again or call us.";
+      status.innerHTML = `<div class="error">${esc(msg)}</div>`;
+      pick.classList.remove("hidden");
+    }
+  }
+
+  // LiveScan receipt upload (Illinois). The receipt finishes the caregiver's fingerprint step; IDPH sends results to Paid.care.
+  async function uploadReceipt(file) {
+    if (!file) return;
+    const box = document.getElementById("rcptbox");
+    box.innerHTML = `<span class="muted">Sending your receipt…</span>`;
+    try {
+      const blob = await prepare(file, box);
+      const fd = new FormData();
+      fd.append("t", token); fd.append("item", "livescan_receipt"); fd.append("file", blob, blob.name || file.name || "receipt.jpg");
+      const r = await fetch("/api/upload", { method: "POST", body: fd });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || r.status);
+      if (j.session) keepSession(j.session);
+      box.innerHTML = `<div class="success">${ICON_OK}<span>Receipt saved. Your results come straight to us from the state.</span></div>`;
+    } catch {
+      box.innerHTML = `<div class="error">We couldn't save your receipt. Please try again or call ${CALLX()}.</div>`;
+    }
+  }
+
+  // Downscale big photos on the phone so uploads are fast and under the 4 MB limit.
+  async function prepare(file, status) {
+    if (!/^image\//.test(file.type) || file.type === "image/heic" || file.type === "image/heif") return file;
+    try {
+      const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
+      const pv = status.querySelector("#pv"); if (pv) pv.src = img.src;
+      const max = 2600, scale = Math.min(1, max / Math.max(img.width, img.height));
+      if (scale === 1 && file.size < 2.5e6) return file;
+      const c = document.createElement("canvas"); c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      const blob = await new Promise(r => c.toBlob(r, "image/jpeg", 0.92));
+      blob.name = (file.name || "photo").replace(/\.[^.]+$/, "") + ".jpg";
+      return blob;
+    } catch { return file; }
+  }
+
+  // Optional expiration date, asked once the photo is picked (never blocks the upload).
+  function askExpiration(key, file) {
+    const it = ITEMS[key];
+    const status = document.getElementById("status"), pick = document.getElementById("pick");
+    pick.classList.add("hidden");
+    status.innerHTML = `<div class="tip" style="margin:0 0 10px"><b>${esc(it.exp)}</b>Optional — it saves your onboarder a step.</div>
+      <input type="date" id="exp" min="${new Date().toISOString().slice(0,10)}">
+      <button class="btn primary" id="expgo">Send my photo</button>
+      <button class="btn ghost" id="expskip">I'm not sure — just send it</button>`;
+    document.getElementById("expgo").onclick = () => upload(key, file, document.getElementById("exp").value || "");
+    document.getElementById("expskip").onclick = () => upload(key, file, "");
+  }
+
+  // Non-driver acknowledgment, signed in the app (replaces the PandaDoc version).
+  const FORM_TERMS = [
+    ["No Personal Vehicle:", "I certify that I do not own, possess, or have regular access to a personal motor vehicle for use during my working hours."],
+    ["No Valid Auto Insurance:", "I certify that I do not maintain active automobile liability insurance coverage."],
+    ["Absolute Driving Prohibition:", "I understand and agree that I am STRICTLY PROHIBITED from operating any motor vehicle to transport my assigned care recipient at any time, for any reason whatsoever. This includes, but is not limited to, running errands, driving to medical appointments, or personal outings."],
+    ["Liability and Violations:", "I acknowledge that any violation of this policy constitutes a material breach of my engagement, will result in immediate termination, and may subject me to personal legal and financial liability in the event of an accident or injury."],
+  ];
+  function signScreen(key) {
+    render(`
+      ${BACK}${dots()}
+      <div class="card">
+        <div class="kicker">Non-driver acknowledgment</div>
+        <h2>I don't drive for my care recipient</h2>
+        <p class="muted small">Roo Home Care LLC dba Paid Care — Caregiver Transportation &amp; Insurance Acknowledgment. Read it, type your name, sign with your finger.</p>
+        <div class="form">
+          <p class="small">By signing below, I, the Caregiver, formally certify, understand, and agree to the following terms and conditions of my engagement with Roo Home Care LLC (dba Paid Care):</p>
+          <ol class="small">${FORM_TERMS.map(([b, t]) => `<li><b>${esc(b)}</b> ${esc(t)}</li>`).join("")}</ol>
+        </div>
+        <label class="lbl">Your full legal name</label>
+        <input type="text" id="signname" autocomplete="name" placeholder="First and last name" style="font:inherit;padding:14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:var(--white);margin:6px 0 12px">
+        <label class="lbl">Sign here with your finger</label>
+        <div class="sigwrap"><canvas id="sig"></canvas><button type="button" class="clear" id="sigclear">Clear</button></div>
+        <label class="agree"><input type="checkbox" id="agree"> <span>I agree that this electronic signature is legally binding, the same as signing on paper.</span></label>
+        <div id="status"></div>
+        <button class="btn primary" id="submit">Sign and send</button>
+      </div>`);
+    document.getElementById("back").onclick = step;
+    const pad = sigPad();
+    document.getElementById("submit").onclick = async () => {
+      const status = document.getElementById("status");
+      const name = document.getElementById("signname").value.trim();
+      if (name.length < 3 || !name.includes(" ")) { status.innerHTML = `<div class="error">Please type your first and last name.</div>`; return; }
+      if (!pad.drew()) { status.innerHTML = `<div class="error">Please sign in the box with your finger.</div>`; return; }
+      if (!document.getElementById("agree").checked) { status.innerHTML = `<div class="error">Please tick the box to agree.</div>`; return; }
+      const btn = document.getElementById("submit"); btn.disabled = true; btn.textContent = "Sending…";
+      try {
+        const r = await fetch("/api/sign", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token, name, signature: pad.png(), agree: true }) });
+        const j = await r.json();
+        if (!r.ok) throw new Error(j.error || r.status);
+        if (j.session) keepSession(j.session); else { const si = session.items.find(i => i.key === key); if (si) { si.done = true; si.via = "non_driver_form"; } }
+        roo("cheer", "Signed!", 2400);
+        render(`${BACK}${dots()}<div class="card"><div class="success">${ICON_OK}<span>Signed and saved, ${esc(session.firstName)}.</span></div><p>Your non-driver acknowledgment is in your file. No insurance card needed.</p><button class="btn primary" id="next">Next</button></div>`);
+        document.getElementById("next").onclick = () => { idx++; step(); };
+      } catch (e) {
+        status.innerHTML = `<div class="error">We couldn't save your signature. Please try again or call ${CALLX()}.</div>`;
+        btn.disabled = false; btn.textContent = "Sign and send";
+      }
+    };
+  }
+
+  function extraScreen(key, x) {
+    const it = ITEMS[key];
+    render(`
+      ${BACK}${dots()}
+      <div class="card">
+        <div class="kicker">${esc(it.title)}</div>
+        <h2>${esc(x.label)}</h2>
+        ${x.askDate ? `<p class="muted">When is your appointment?</p><input type="date" id="date">` : `<p class="muted">We'll note this on your file.</p>`}
+        <button class="btn primary" id="confirm">Confirm</button>
+      </div>`);
+    document.getElementById("back").onclick = step;
+    document.getElementById("confirm").onclick = async () => {
+      const detail = x.askDate ? (document.getElementById("date").value || "") : "";
+      document.getElementById("confirm").disabled = true;
+      await mark(key, x.action, detail);
+      render(`${BACK}${dots()}<div class="card"><div class="success">${ICON_OK}<span>Noted.</span></div><p>${esc(x.after)}</p><button class="btn primary" id="next">Next</button></div>`);
+      document.getElementById("next").onclick = () => { idx++; step(); };
+    };
+  }
+
+  function helpScreen(key) {
+    const it = ITEMS[key], o = ob() || "your onboarder";
+    const letter = key === "education" && session.state === "IL";
+    render(`
+      ${BACK}${dots()}
+      <div class="card">
+        <div class="kicker">${esc(it.title)}</div>
+        <h2>${esc(it.help.label)}</h2>
+        ${letter
+          ? `<p>No problem. Someone who has seen you give care can sign a <b>Letter of Experience</b> for you right here — a family member, friend, neighbor or past client. It takes about 3 minutes.</p>
+             <p class="small muted">It can't be you or ${crName()}.</p>
+             <button class="btn primary" id="letter">Get my Letter of Experience signed</button>
+             <a class="btn secondary" href="${CALL_HREF()}">${ICON_PHONE}<span>Rather talk it through? Call ${phoneFor()}</span></a>`
+          : `<p>${esc(it.help.text)}</p>
+             ${key === "fingerprinting" ? liveScanBlock() : ""}
+             <a class="btn primary" href="${CALL_HREF()}">${ICON_PHONE}<span>Call us: ${phoneFor()}</span></a>`}
+      </div>`);
+    document.getElementById("back").onclick = step;
+    if (letter) document.getElementById("letter").onclick = () => letterIntro(key);
+    wireLiveScan();
+  }
+
+  // ---------- LiveScan Request form (Illinois) ----------
+  // Opens the caregiver's own form (it holds their SSN, so the server requires a text-verified device).
+  // Forms are only good for 10 days after we send them.
+  const fmtShort = d => { try { return new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric" }); } catch { return d; } };
+  function liveScanBlock() {
+    const ls = session.livescan;
+    if (!ls || !ls.available) {
+      if (session.state !== "IL") return "";
+      const idDone = (session.items.find(i => i.key === "id") || {}).done;
+      return `<div class="refnote">${idDone
+        ? `<b>Your LiveScan fingerprint form is on the way.</b> We have your ID, so ${ob() || "your onboarder"} will set up your form and send it to you. Once it arrives, it will show up right here.`
+        : `<b>We need your ID first.</b> Once we have your ID or driver's license, ${ob() || "your onboarder"} will set up your LiveScan fingerprint form and send it to you.`}</div>`;
+    }
+    const receipt = ls.hasReceipt ? `<p class="small" style="margin:6px 0 0">We have your fingerprint receipt. Your results come straight to us from the state, so there's nothing else to send.</p>` : "";
+    if (ls.expired) return `<div class="refnote"><b>Your LiveScan form expired${ls.expires ? ` on ${fmtShort(ls.expires)}` : ""}.</b> Forms are only good for 10 days, so you'll need a new one before you get fingerprinted.${receipt}<a class="linkbtn" style="margin:8px 0 0;text-align:left" href="${CALL_HREF()}">Call us for a new form: ${phoneFor()}</a></div>`;
+    if (ls.viewable === false) return `<div class="refnote">Your LiveScan Request form${ls.expires ? ` is good until <b>${fmtShort(ls.expires)}</b> (10 days after we sent it) — get fingerprinted before then` : ""}.${receipt}<a class="linkbtn" style="margin:8px 0 0;text-align:left" href="${CALL_HREF()}">Need your form again? Call ${phoneFor()}</a></div>`;
+    return `<div class="refnote">Your LiveScan Request form${ls.expires ? ` is good until <b>${fmtShort(ls.expires)}</b> (10 days after we sent it) — get fingerprinted before then` : ""}.${receipt}<a class="linkbtn" style="margin:8px 0 0;text-align:left" href="https://docs.paid.care/api/livescan?t=${encodeURIComponent(token)}" target="_blank" rel="noopener noreferrer">Click here to see your form</a></div>`;
+  }
+  function wireLiveScan() {
+    const b = document.getElementById("lsnew");
+    if (!b) return;
+    b.onclick = async () => {
+      b.disabled = true;
+      await mark("fingerprinting", "newform", (session.livescan && session.livescan.sent) || "");
+      b.outerHTML = `<div class="success" style="margin-top:8px">${ICON_OK}<span>Asked! ${ob() || "Your onboarder"} will send a new form.</span></div>`;
+    };
+  }
+
+  // ---------- Letter of Experience (Illinois "HCA Experience Letter") ----------
+  // Signed by a reference who has seen the caregiver give care. Never the caregiver or the care recipient.
+  function letterIntro(key) {
+    const url = session.letterToken ? `${location.origin}/l/${session.letterToken}` : "";
+    render(`
+      ${BACK}${dots()}
+      <div class="card">
+        <div class="kicker">Letter of Experience</div>
+        <h2>Who's signing for you?</h2>
+        <p>Pick someone who has seen you take care of someone — a family member, friend, neighbor or a past client. They'll need their ID or driver's license number handy.</p>
+        <div class="refnote">Not you, and not ${crName()}. The state needs it to come from someone else.</div>
+        <button class="btn primary" id="handoff">They're with me — hand them my phone</button>
+        ${url ? `<button class="btn secondary" id="share">Text them a link to sign</button>` : ""}
+        <div id="status"></div>
+      </div>`);
+    document.getElementById("back").onclick = () => helpScreen(key);
+    document.getElementById("handoff").onclick = () => letterForm({ key, mode: "handoff" });
+    const sh = document.getElementById("share");
+    if (sh) sh.onclick = async () => {
+      const text = `Hi! Could you sign a short Letter of Experience for me for Paid.care? It takes about 3 minutes: ${url}`;
+      const sent = async () => {
+        await mark(key, "letter_sent", "");
+        render(`${BACK}${dots()}<div class="card"><div class="success">${ICON_OK}<span>Link sent.</span></div><p>When they sign, the letter goes straight into your file — you don't need to do anything else for this one.</p><button class="btn primary" id="next">Next</button></div>`);
+        document.getElementById("back").onclick = () => letterIntro(key);
+        document.getElementById("next").onclick = () => { idx++; step(); };
+      };
+      if (navigator.share) {
+        try { await navigator.share({ title: "Letter of Experience", text }); await sent(); } catch { /* share sheet closed */ }
+        return;
+      }
+      // No share sheet (e.g. a computer): show the link to text or copy.
+      document.getElementById("status").innerHTML = `<div class="refnote" style="word-break:break-all"><b>Send them this link:</b><br>${esc(url)}
+        <a class="linkbtn" style="margin:8px 0 0;text-align:left" href="sms:?&body=${encodeURIComponent(text)}" id="smslink">Text it from my phone</a>
+        <button type="button" class="linkbtn" style="margin:6px 0 0;text-align:left" id="copylink">Copy the link</button></div>`;
+      document.getElementById("smslink").onclick = () => setTimeout(sent, 800);
+      document.getElementById("copylink").onclick = async () => { try { await navigator.clipboard.writeText(text); document.getElementById("copylink").textContent = "Copied! Paste it in a text or email."; setTimeout(sent, 1500); } catch {} };
+    };
+  }
+
+  // mode: "handoff" (caregiver's phone), "link" (reference opened /l/<token>)
+  function letterForm({ key, mode }) {
+    const aide = esc(session.fullName || session.firstName || "");
+    const aideFirst = esc(session.firstName || "the caregiver");
+    const cr = crName();
+    const f = (id, label, attrs = "") => `<label class="lbl" for="${id}">${label}</label><input class="field" id="${id}" ${attrs}>`;
+    render(`
+      ${mode === "handoff" ? BACK + dots() : ""}
+      <div class="card">
+        <div class="kicker">Letter of Experience · for the person signing</div>
+        <h2>Thanks for vouching for ${aideFirst}!</h2>
+        <p class="muted small">This fills in Paid.care's HCA Experience Letter, which tells the state that ${aideFirst} has experience caring for others. Everything goes privately into their file.</p>
+        ${f("aide", "Caregiver's full name", `value="${aide}" autocomplete="off"`)}
+        ${f("ref", "Your full name", `autocomplete="name" placeholder="First and last name"`)}
+        <label class="lbl" for="dob">Your date of birth</label>${dobField("dob", "")}
+        ${f("born", "Where were you born?", `placeholder="City, State"`)}
+        ${f("idn", "Your state ID or driver's license number", `autocomplete="off" autocapitalize="characters"`)}
+        <div class="row2">
+          <div>${f("yk", `Years you've known ${aideFirst}`, `type="number" inputmode="numeric" min="0" max="99"`)}</div>
+          <div>${f("yc", "Years of care given", `type="number" inputmode="numeric" min="0" max="99"`)}</div>
+        </div>
+        ${f("rel", `Who did ${aideFirst} take care of?`, `placeholder="Their relationship to you — e.g. my mother, me, my neighbor"`)}
+        <label class="lbl" for="rphone">Your phone</label><input type="tel" id="rphone" inputmode="numeric" autocomplete="tel" placeholder="(312) 555-0100">
+        ${f("addr", "Your address", `autocomplete="street-address" placeholder="Street, city, state, ZIP"`)}
+        <label class="lbl">Sign here with your finger</label>
+        <div class="sigwrap"><canvas id="sig"></canvas><button type="button" class="clear" id="sigclear">Clear</button></div>
+        <label class="agree"><input type="checkbox" id="notcg"> <span>I am not ${aideFirst}, and I am not ${cr}.</span></label>
+        <label class="agree"><input type="checkbox" id="agree"> <span>Everything above is true, and I agree this electronic signature is legally binding, the same as signing on paper.</span></label>
+        <div id="status"></div>
+        <button class="btn primary" id="submit">Sign the letter</button>
+      </div>`);
+    if (mode === "handoff") document.getElementById("back").onclick = () => letterIntro(key);
+    wireDob(document.getElementById("dob"));
+    const ph = document.getElementById("rphone");
+    ph.oninput = () => { const d = ph.value.replace(/\D/g, "").slice(0, 10); ph.value = d.length > 6 ? `(${d.slice(0,3)}) ${d.slice(3,6)}-${d.slice(6)}` : d.length > 3 ? `(${d.slice(0,3)}) ${d.slice(3)}` : d; };
+    const pad = sigPad();
+    document.getElementById("submit").onclick = async () => {
+      const v = id => document.getElementById(id).value.trim();
+      const status = document.getElementById("status");
+      const err = m => { status.innerHTML = `<div class="error">${m}</div>`; };
+      const body = { aideName: v("aide"), refName: v("ref"), dob: mdyToIso(v("dob")) || (v("dob") ? "bad" : ""), birthPlace: v("born"), idNumber: v("idn"), yearsKnown: v("yk"), relationship: v("rel"), yearsCare: v("yc"), phone: v("rphone"), address: v("addr") };
+      if (!body.refName.includes(" ")) return err("Please type your first and last name.");
+      if (body.dob === "bad") return err("Please type your date of birth like this: 04/15/1975 (month / day / year).");
+      if (Object.values(body).some(x => !x)) return err("Please fill in every box — the state needs all of it.");
+      if (body.phone.replace(/\D/g, "").length !== 10) return err("Please enter a 10-digit phone number.");
+      if (!pad.drew()) return err("Please sign in the box with your finger.");
+      if (!document.getElementById("notcg").checked) return err(`The letter has to be signed by someone other than ${aideFirst} or ${cr}.`);
+      if (!document.getElementById("agree").checked) return err("Please tick the box to agree.");
+      const btn = document.getElementById("submit"); btn.disabled = true; btn.textContent = "Sending…";
+      try {
+        const r = await fetch("/api/letter", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...body, signature: pad.png(), agree: true, notCgCr: true, ...(mode === "link" ? { lt: letterLink } : { t: token }) }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) {
+          if (j.error === "signer_is_cg_or_cr") throw new Error(`This letter has to come from someone other than ${aideFirst} or ${cr}. Please hand it to another person who has seen ${aideFirst} give care.`);
+          throw new Error(`We couldn't save the letter. Please try again${mode === "link" ? "" : ` or call ${CALLX()}`}.`);
+        }
+        roo("cheer", "Signed!", 2400);
+        if (mode === "link") {
+          helper.classList.add("hidden");
+          render(`<div class="card" style="text-align:center"><div class="celebrate">${ROO}</div><h1>Thank you!</h1><p>Your Letter of Experience for ${aideFirst} is signed and in their Paid.care file. You can close this page.</p></div>`);
+        } else {
+          if (j.session) keepSession(j.session); else { const si = session.items.find(i => i.key === key); if (si) si.done = true; }
+          render(`${BACK}${dots()}<div class="card"><div class="success">${ICON_OK}<span>Letter signed and saved.</span></div><p>Thank them for us! Your Letter of Experience is in your file — ${ob() || "your onboarder"} will review it.</p><button class="btn primary" id="next">Next</button></div>`);
+          document.getElementById("next").onclick = () => { idx++; step(); };
+        }
+      } catch (e) {
+        err(e.message); btn.disabled = false; btn.textContent = "Sign the letter";
+      }
+    };
+  }
+
+  // Shared finger-signature pad. Exports a trimmed, downscaled PNG so uploads stay small.
+  function sigPad() {
+    const canvas = document.getElementById("sig"), ctx = canvas.getContext("2d");
+    let drawing = false, drew = false;
+    const size = () => { const r = canvas.getBoundingClientRect(); canvas.width = r.width * 2; canvas.height = r.height * 2; ctx.scale(2, 2); ctx.lineWidth = 2.4; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.strokeStyle = "#1c1c1b"; };
+    size();
+    const pos = e => { const r = canvas.getBoundingClientRect(); const p = e.touches ? e.touches[0] : e; return [p.clientX - r.left, p.clientY - r.top]; };
+    canvas.addEventListener("pointerdown", e => { drawing = true; drew = true; const [x, y] = pos(e); ctx.beginPath(); ctx.moveTo(x, y); e.preventDefault(); });
+    canvas.addEventListener("pointermove", e => { if (!drawing) return; const [x, y] = pos(e); ctx.lineTo(x, y); ctx.stroke(); e.preventDefault(); });
+    window.addEventListener("pointerup", () => { drawing = false; });
+    document.getElementById("sigclear").onclick = () => { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); size(); drew = false; };
+    const png = () => {
+      const max = 900, s = Math.min(1, max / canvas.width);
+      const out = document.createElement("canvas"); out.width = Math.round(canvas.width * s); out.height = Math.round(canvas.height * s);
+      out.getContext("2d").drawImage(canvas, 0, 0, out.width, out.height);
+      return out.toDataURL("image/png");
+    };
+    return { drew: () => drew, png };
+  }
+
+  async function loadLetterOnly() {
+    try {
+      const r = await fetch(`/api/session?lt=${encodeURIComponent(letterLink)}`);
+      if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || r.status);
+      session = await r.json();
+      const brand = document.querySelector("header .brand"); if (brand) brand.removeAttribute("href");
+      if (session.educationDone) {
+        render(`<div class="card" style="text-align:center"><div class="celebrate">${ROO}</div><h1>Already taken care of</h1><p>${esc(session.firstName)}'s proof of experience is already in their file. Thank you — nothing else is needed.</p></div>`);
+        helper.classList.add("hidden"); return;
+      }
+      letterForm({ key: "education", mode: "link" });
+    } catch (e) {
+      render(`<div class="card"><div class="hero">${ROO}<div class="bubble">Hmm, that didn't work.</div></div><h1>We couldn't open this letter</h1><p class="muted">Please ask the person who sent it to send the link again, or call 312-241-1839.</p></div>`);
+    }
+  }
+
+  async function mark(item, action, detail) {
+    try { await fetch("/api/mark", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token, item, action, detail }) }); } catch {}
+  }
+
+  // Illinois: last question — the home visit with their CCU (writes HubSpot deal "Home visit date").
+  // Shows the CCU/DHS Office Name + Phone from the deal so they can call to schedule.
+  let visitAsked = false;
+  const fmtDate = d => { try { return new Date(d + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }); } catch { return d; } };
+  const crName = () => session.crFirst ? esc(session.crFirst) : "the person you care for";
+  const crCap = () => session.crFirst ? esc(session.crFirst) : "The person you care for";
+  const fmtPhone = d => d ? `(${d.slice(0,3)}) ${d.slice(3,6)}-${d.slice(6)}` : "";
+  const ccuCard = () => session.ccuName || session.ccuPhone ? `
+        <div class="ccu">
+          <div class="ccu-label">Your CCU office</div>
+          ${session.ccuName ? `<div class="ccu-name">${esc(session.ccuName)}</div>` : ""}
+          ${session.ccuPhone ? `<a class="btn secondary" style="margin-top:8px" href="tel:+1${session.ccuPhone}">${ICON_PHONE}<span>Call ${fmtPhone(session.ccuPhone)}</span></a>` : ""}
+        </div>` : "";
+  // Ask about the CCU home visit only while it's still ahead: no date yet, or a date that hasn't passed.
+  // Never once the deal is in Home Visit Completed or later (server sets homeVisitDone).
+  // Only ask about the CCU home visit once the referral has gone in (or the deal is at the background-check /
+  // home-visit stage). Brand-new caregivers were entering made-up dates (JR 2026-11-17).
+  const VISIT_STAGES = ["1426717703", "1368995461"];
+  const visitPending = () => session.state === "IL" && !session.homeVisitDone && !session.gated && (!!session.referralDate || VISIT_STAGES.includes(session.dealStage || ""));
+  function visitScreen() {
+    visitAsked = true;
+    roo("hop", "One last thing!", 2200);
+    render(`
+      ${BACK}
+      <div class="card">
+        <div class="kicker">One last thing</div>
+        <h2>Has your CCU already scheduled your home visit?</h2>
+        <p class="muted">Your CCU (Care Coordination Unit) comes to the home to set up services before care can start. We're not asking you to pick a date — only to tell us the date if the CCU already gave you one.</p>
+        <button class="btn primary" id="hvyes">Yes — the CCU gave us a date</button>
+        <button class="btn secondary" id="hvno">No, not yet</button>
+        <button class="btn ghost" id="hvskip" style="margin-top:8px">Skip</button>
+      </div>`);
+    document.getElementById("hvskip").onclick = finished;
+    const vb0 = document.getElementById("back"); if (vb0) vb0.onclick = () => { visitAsked = false; if (queue.length) { idx = queue.length - 1; step(); } else welcome(); };
+    document.getElementById("hvyes").onclick = visitDateScreen;
+    document.getElementById("hvno").onclick = async () => {
+      document.getElementById("hvno").disabled = true;
+      try { await fetch("/api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token, unknown: true }) }); } catch {}
+      noDateScreen();
+    };
+  }
+  function visitDateScreen() {
+    visitAsked = true;
+    render(`
+      ${BACK}
+      <div class="card">
+        <div class="kicker">One last thing</div>
+        <h2>When is the home visit?</h2>
+        <p class="muted">Enter the date the CCU gave you.</p>
+        ${ccuCard()}
+        <label class="lbl" for="hv">Home visit date</label>
+        <input type="date" id="hv" value="${esc(session.homeVisitDate || "")}">
+        <div id="status"></div>
+        <button class="btn primary" id="hvsave">${ICON_OK}<span>Save my visit date</span></button>
+        <button class="btn secondary" id="hvunknown">Actually, we don't have a date yet</button>
+        <button class="btn ghost" id="hvskip" style="margin-top:8px">Skip</button>
+      </div>`);
+    document.getElementById("hvskip").onclick = finished;
+    const vb = document.getElementById("back"); if (vb) vb.onclick = visitScreen;
+    document.getElementById("hvunknown").onclick = async () => {
+      document.getElementById("hvunknown").disabled = true;
+      try { await fetch("/api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token, unknown: true }) }); } catch {}
+      noDateScreen();
+    };
+    document.getElementById("hvsave").onclick = async () => {
+      const d = document.getElementById("hv").value, status = document.getElementById("status");
+      if (!d) { status.innerHTML = `<div class="error">Pick the date of your home visit, or tap "Actually, we don't have a date yet".</div>`; return; }
+      const btn = document.getElementById("hvsave"); btn.disabled = true;
+      try {
+        const r = await fetch("/api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token, date: d }) });
+        if (!r.ok) throw new Error();
+        session.homeVisitDate = d;
+        roo("cheer", "Got it!", 2000);
+        finished();
+      } catch {
+        status.innerHTML = `<div class="error">We couldn't save that. Please try again or call ${CALLX()}.</div>`; btn.disabled = false;
+      }
+    };
+  }
+
+  // No date yet: the next step is theirs — call their own CCU office to schedule the home visit.
+  function noDateScreen() {
+    const name = session.ccuName ? esc(session.ccuName) : "your CCU";
+    roo("hop", "Time to call the CCU!", 2400);
+    if (session.ccuPhone) {
+      render(`
+        ${BACK}
+        <div class="card">
+          <div class="kicker">Your next step</div>
+          <h2>Have ${crName()} call ${name} to schedule the home visit</h2>
+          <p class="muted">The CCU needs to hear from ${crName()} directly. Sit with them (or join on speaker) and help them make the call.</p>
+          <div class="roo-tip">${face()}<div class="tip"><b>What ${crName()} can say</b>"Hi, I'm calling to schedule my home visit. My family caregiver is with Paid.care and is here with me."</div></div>
+          <div class="ccu">
+            <div class="ccu-label">CCU office</div>
+            ${session.ccuName ? `<div class="ccu-name">${esc(session.ccuName)}</div>` : ""}
+            <div class="ccu-phone">${fmtPhone(session.ccuPhone)}</div>
+          </div>
+          <a class="btn primary" href="tel:+1${session.ccuPhone}">${ICON_PHONE}<span>Call the CCU: ${fmtPhone(session.ccuPhone)}</span></a>
+          <button class="btn secondary" id="gotdate">We called — we have a date</button>
+          <button class="btn ghost" id="later" style="margin-top:8px">We'll call later</button>
+        </div>`);
+    } else {
+      render(`
+        ${BACK}
+        <div class="card">
+          <div class="kicker">Your next step</div>
+          <h2>Have ${crName()} call the CCU to schedule the home visit</h2>
+          <p class="muted">The CCU (Care Coordination Unit) needs to hear from ${crName()} directly, with you there to help. We don't have the CCU's number on file yet — ${ob() ? ob() : "your onboarder"} will text it to you.</p>
+          <button class="btn secondary" id="gotdate">We have a date now</button>
+          <button class="btn ghost" id="later" style="margin-top:8px">Finish</button>
+        </div>`);
+    }
+    document.getElementById("gotdate").onclick = visitDateScreen;
+    document.getElementById("back").onclick = () => visitScreen();
+    document.getElementById("later").onclick = finished;
+  }
+
+  // Illinois: when Roo Home Care sent the referral to the CCU, and when to call them if they haven't heard.
+  function referralNote() {
+    if (!visitPending() || session.homeVisitDate) return "";
+    const ccu = session.ccuName ? esc(session.ccuName) : "your CCU";
+    const call = session.ccuPhone ? ` at <a href="tel:+1${session.ccuPhone}" style="color:var(--coral-text);font-weight:700">${fmtPhone(session.ccuPhone)}</a>` : "";
+    if (!session.referralDate) return `<div class="ccu" style="text-align:left"><div class="ccu-label">Your referral</div><p class="small" style="margin:4px 0 0">Roo Home Care sends your referral to ${ccu}. If you haven't heard from them within 2 weeks of that, give them a call${call}!</p></div>`;
+    const sent = new Date(session.referralDate + "T12:00:00"), by = new Date(sent.getTime() + 14 * 864e5);
+    const opts = { month: "long", day: "numeric", year: "numeric" };
+    const late = Date.now() > by.getTime();
+    return `<div class="ccu" style="text-align:left"><div class="ccu-label">Your referral</div>
+      <div class="ccu-name">Roo Home Care submitted your referral on ${sent.toLocaleDateString("en-US", opts)}</div>
+      <p class="small" style="margin:4px 0 0">${late
+        ? `It's been more than 2 weeks. If you haven't heard from ${ccu}, give them a call${call} today!`
+        : `If you haven't heard from ${ccu} by <b>${by.toLocaleDateString("en-US", { month: "long", day: "numeric" })}</b> (2 weeks after), give them a call${call}!`}</p></div>`;
+  }
+
+  // "Remind me before my home visit": a simple, upbeat check at the end. Tapping it saves right away.
+  function reminderCard() {
+    if (session.state !== "IL" || !visitPending()) return "";
+    const when = session.homeVisitDate ? `the day before your visit on <b>${esc(fmtDate(session.homeVisitDate))}</b>` : "the day before your visit";
+    const on = !!session.reminders;
+    return `<div class="ccu" style="text-align:left" id="remcard">
+      <label style="display:flex;gap:12px;align-items:center;cursor:pointer">
+        <input type="checkbox" id="remok" ${on ? "checked" : ""} style="width:26px;height:26px;flex:none;accent-color:var(--coral)">
+        <span><span class="ccu-name" style="display:block">${on ? "🎉 You're on the list!" : "Remind me before my home visit"}</span>
+        <span class="small muted">${on ? `We'll reach out ${when} with how to get ready.` : `We'll reach out ${when} with how to get ready, and check in along the way.`}</span></span>
+      </label></div>`;
+  }
+  function wireReminders() {
+    const ok = document.getElementById("remok"); if (!ok) return;
+    ok.onchange = async () => {
+      const on = ok.checked; session.reminders = on;
+      const c = document.getElementById("remcard"); c.outerHTML = reminderCard(); wireReminders();
+      if (on) roo("cheer", "We'll remind you!", 2000);
+      try { await fetch("/api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token, reminders: on }) }); } catch {}
+    };
+  }
+
+  function finished() {
+    if (visitPending() && !visitAsked) return visitScreen();
+    const name = esc(session.firstName), o = ob() || "Your onboarder";
+    const left = session.items.filter(i => !i.done && !(i.key === "care_courses" && session.hspEligible) && (!session.gated || i.key === "chri" || i.key === "id"));
+    idx = queue.length;
+    if (session.gated && !left.length) {
+      render(`
+        <div class="card" style="text-align:center">
+          <div class="celebrate">${ROO}</div>
+          <h1>Thanks, ${name}! That's all for now.</h1>
+          <p>We have your application${(session.items.find(i => i.key === "id") || {}).done ? " and ID" : ""}. ${o} will call you soon to set up your background check and training — you don't need to do anything else until then.</p>
+          ${SAVE_CONTACT()}
+          <a class="btn ghost" href="${CALL_HREF()}">Questions? Call ${phoneFor()}</a>
+        </div>`);
+      return;
+    }
+    render(`
+      ${BACK}${queue.length ? dots() : ""}
+      <div class="card" style="text-align:center">
+        <div class="celebrate">${ROO}</div>
+        <h1>${left.length ? `Thanks, ${name}!` : `You're all set, ${name}!`}</h1>
+        ${left.length
+          ? `<p>We've saved what you sent. Still open: <b>${left.map(i => esc(ITEMS[i.key].short)).join(", ")}</b>. Come back to this link any time to finish.</p>`
+          : `<p>Everything we need is in your file. ${o} will reach out about your next step.</p>`}
+        ${visitPending() && !session.homeVisitDate && session.ccuPhone ? `<div class="ccu" style="text-align:left"><div class="ccu-label">Don't forget: schedule the home visit</div><div class="ccu-name">Have ${crName()} call ${session.ccuName ? esc(session.ccuName) : "the CCU"}, with you on the line</div><a class="btn primary" style="margin-top:8px" href="tel:+1${session.ccuPhone}">${ICON_PHONE}<span>Call the CCU: ${fmtPhone(session.ccuPhone)}</span></a></div>` : ""}
+        ${visitPending() && session.homeVisitDate ? `<div class="ccu" style="text-align:left"><div class="ccu-label">Home visit with your CCU</div><div class="ccu-name">${esc(fmtDate(session.homeVisitDate))} · <a href="#" id="hvchange" style="color:var(--coral-text);font-weight:700">Change</a></div>${session.ccuName ? `<div class="small muted">${esc(session.ccuName)}${session.ccuPhone ? ` · <a href="tel:+1${session.ccuPhone}" style="color:var(--coral-text);font-weight:700">${fmtPhone(session.ccuPhone)}</a>` : ""}</div>` : ""}</div>` : ""}
+        ${referralNote()}
+        ${reminderCard()}
+        ${SAVE_CONTACT()}
+        ${reuploadable().length ? `<p class="small muted" style="margin-top:14px">Need to fix or add a document? ${reuploadable().map(i => `<a href="#" data-again="${i.key}" style="color:var(--coral-text);font-weight:700;white-space:nowrap">${esc(ITEMS[i.key].short || ITEMS[i.key].title)}</a>`).join(" · ")}</p>` : ""}
+        <a class="btn secondary" href="${CALL_HREF()}">Questions? Call ${phoneFor()}</a>
+      </div>`);
+    wireAddAnother(); wireReminders();
+    const ch = document.getElementById("hvchange"); if (ch) ch.onclick = e => { e.preventDefault(); visitScreen(); };
+    document.getElementById("back").onclick = () => { if (visitAsked && visitPending()) return visitScreen(); if (queue.length) { idx = queue.length - 1; step(); } else welcome(); };
+  }
+
+  // ---------- Ask Roo (chat) ----------
+  // Answers from Paid.care's Illinois SOPs + Guidebook via /api/roo. The conversation lives only in this tab.
+  const chat = { open: false, msgs: [], busy: false };
+  const chatEl = document.getElementById("roo-chat"), msgsEl = document.getElementById("roo-msgs"), chipsEl = document.getElementById("roo-chips");
+  const CHIPS = () => session && session.state === "IN"
+    ? ["What CPR class counts?", "Where do I get a TB test?", "What happens after my documents?"]
+    : ["How do I schedule the home visit?", "Where do I get fingerprinted?", "What counts as proof of education?", "What happens after my documents?"];
+  // Roo sometimes answers with **bold** / *italic*: show it as formatting, never as raw asterisks (text is escaped first).
+  const rooFmt = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<i>$2</i>").replace(/^#+\s*/gm, "");
+  function drawChat() {
+    msgsEl.innerHTML = chat.msgs.map(m => `<div class="m ${m.role === "user" ? "me" : "roo"}"${m.role === "user" ? " data-notr" : ""}>${m.role === "user" ? esc(m.content) : rooFmt(m.content)}</div>`).join("") + (chat.busy ? `<div class="m roo">…</div>` : "");
+    chipsEl.innerHTML = chat.msgs.length <= 1 ? CHIPS().map(c => `<button type="button">${esc(c)}</button>`).join("") : "";
+    chipsEl.querySelectorAll("button").forEach(b => b.onclick = () => ask(b.textContent));
+    msgsEl.scrollTop = msgsEl.scrollHeight;
+  }
+  function openChat() {
+    if (!chat.msgs.length) chat.msgs.push({ role: "assistant", content: `Hi${session && session.firstName && session.firstName !== "there" ? " " + session.firstName : ""}! I'm Roo. Ask me anything about getting set up — documents, fingerprints, your CCU home visit, or what happens next.` });
+    chat.open = true; chatEl.classList.remove("hidden"); helper.style.visibility = "hidden"; drawChat();
+    setTimeout(() => document.getElementById("roo-in").focus(), 50);
+  }
+  function closeChat() { chat.open = false; chatEl.classList.add("hidden"); helper.style.visibility = ""; }
+  async function ask(text) {
+    text = String(text || "").trim(); if (!text || chat.busy) return "";
+    chat.msgs.push({ role: "user", content: text }); chat.busy = true; drawChat();
+    let reply = "", action = null;
+    try {
+      const r = await fetch("/api/roo", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: token || "", voice: talk.on, lang: window.__pcLang || "en", messages: chat.msgs.filter((m, i) => i > 0 || m.role === "user") }) });
+      const j = await r.json().catch(() => ({}));
+      reply = r.ok && j.reply ? j.reply : `I can't answer right now. Please call ${phoneFor()} — the team is happy to help.`;
+      action = r.ok ? j.action : null;
+    } catch { reply = `I can't answer right now. Please call ${phoneFor()}.`; }
+    chat.msgs.push({ role: "assistant", content: reply });
+    chat.busy = false; drawChat();
+    if (action) await rooAction(action);
+    return reply;
+  }
+
+  // Roo can do a few things for the caregiver (it always asks first): resend Care Courses, ask for a new LiveScan
+  // form (both create a task for their onboarder), or open a step of the checklist.
+  async function rooAction(a) {
+    if (a.type === "do" && a.key === "care_courses_resend") await mark("care_courses", "resend", "asked Roo");
+    else if (a.type === "do" && a.key === "livescan_newform") await mark("fingerprinting", "newform", (session && session.livescan && session.livescan.sent) || "asked Roo");
+    else if (a.type === "go" && session && ITEMS[a.key] && session.items.some(i => i.key === a.key)) {
+      setTimeout(() => {
+        if (!queue.includes(a.key)) queue.splice(Math.min(idx, queue.length), 0, a.key);
+        idx = queue.indexOf(a.key);
+        if (talk.on) stopTalk();
+        closeChat();
+        step();
+      }, talk.on ? 1200 : 600);
+    }
+  }
+
+  // ---------- Talk to Roo (voice, back-and-forth) ----------
+  // Uses the phone's own speech recognition + voice (no extra service). Roo listens, answers out loud, asks a
+  // follow-up when it needs more detail, then listens again — until the caregiver taps Stop or says goodbye.
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const canSpeak = "speechSynthesis" in window;
+  const talk = { on: false, rec: null, misses: 0 };
+  const talkEl = document.getElementById("roo-talkbar"), stEl = document.getElementById("roo-st");
+  const VOICE_LANG = { es: "es-US", pl: "pl-PL", zh: "zh-CN", "zh-TW": "zh-TW", ar: "ar-SA", tl: "fil-PH", ko: "ko-KR", ru: "ru-RU", uk: "uk-UA", vi: "vi-VN", hi: "hi-IN", ur: "ur-PK", gu: "gu-IN", fr: "fr-FR", pt: "pt-BR", it: "it-IT", de: "de-DE", el: "el-GR", ja: "ja-JP", bn: "bn-IN", pa: "pa-IN", fa: "fa-IR", ro: "ro-RO", ne: "ne-NP", sw: "sw-KE" };
+  let lang = "en-US";
+  const syncVoiceLang = () => { lang = VOICE_LANG[window.__pcLang] || (/^es/i.test(navigator.language || "") && !window.__pcLang ? "es-US" : "en-US"); };
+  syncVoiceLang(); window.addEventListener("pclang", syncVoiceLang);
+  function talkState(s, msg, sub) {
+    talkEl.classList.remove("listening", "thinking", "speaking"); if (s) talkEl.classList.add(s);
+    stEl.innerHTML = esc(msg) + (sub ? `<small>${esc(sub)}</small>` : "");
+  }
+  function pickVoice() {
+    const vs = speechSynthesis.getVoices().filter(v => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2)));
+    // Fallback only (when the natural voice service is unavailable): prefer the phone's best female voices.
+    const male = /\b(alex|fred|daniel|tom|aaron|arthur|guy|david|mark|james|george|ralph|bruce|junior|albert|reed|rocko|eddy|grandpa)\b/i;
+    const ok = vs.filter(v => !male.test(v.name));
+    const rank = [/aria.*natural|jenny.*natural|ava.*natural/i, /\b(ava|samantha|allison|susan|zoe|nicky)\b.*(premium|enhanced)/i, /natural|premium|enhanced|neural/i, /google us english|google español|samantha|ava|allison|susan|zira|paulina|monica/i];
+    for (const rx of rank) { const v = ok.find(v => rx.test(v.name)); if (v) return v; }
+    return ok[0] || vs[0] || null;
+  }
+  const spoken = t => String(t || "").replace(/\*\*?|#+\s*|[_`>•]/g, "").replace(/https?:\/\/(www\.)?/g, "").replace(/docs\.paid\.care/gi, "docs dot paid dot care").replace(/paid\.care/gi, "paid dot care").replace(/\b(\d{3})[-. ](\d{3})[-. ](\d{4})\b/g, "$1, $2, $3");
+  const say = text => sayPhone(text);
+  function sayPhone(text) {
+    return new Promise(res => {
+      if (!canSpeak || !text) return res();
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(spoken(text)); u.lang = lang; u.rate = 1.0; u.pitch = 1.05;
+      const v = pickVoice(); if (v) u.voice = v;
+      let fin = false; const end = () => { if (!fin) { fin = true; res(); } };
+      u.onend = u.onerror = end;
+      setTimeout(end, 4000 + spoken(text).length * 90); // never hang if the phone's voice stalls
+      try { speechSynthesis.speak(u); } catch { end(); }
+    });
+  }
+  function listen() {
+    if (!talk.on) return;
+    let heard = "", done = false;
+    const rec = new SR(); talk.rec = rec;
+    rec.lang = lang; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+    talkState("listening", "Listening…", "Go ahead and talk. Tap Stop when you're done with Roo.");
+    rec.onresult = e => {
+      let s = ""; for (const r of e.results) s += r[0].transcript;
+      heard = s; talkState("listening", "“" + s + "”");
+    };
+    rec.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed") { done = true; stopTalk("Roo needs microphone access to talk. You can still type below."); } };
+    rec.onend = async () => {
+      if (done || !talk.on) return;
+      talk.rec = null;
+      const q = heard.trim();
+      if (!q) {
+        if (++talk.misses >= 2) return stopTalk("I didn't hear anything, so I stopped listening. Tap 🎙 Talk to try again.");
+        return listen();
+      }
+      talk.misses = 0;
+      talkState("thinking", "Roo is thinking…");
+      const reply = await ask(q);
+      if (!talk.on) return;
+      talkState("speaking", "Roo is talking…", "Tap Stop to end, or just wait to answer.");
+      await say(reply);
+      if (!talk.on) return;
+      if (/\b(bye|goodbye|have a (great|good|nice) day|take care)\b/i.test(reply) && /\b(thanks|thank you|bye|that'?s all|no(pe)?|i'?m good)\b/i.test(q)) return stopTalk();
+      listen();
+    };
+    try { rec.start(); } catch { setTimeout(listen, 300); }
+  }
+  async function startTalk() {
+    if (!SR) return;
+    if (!chat.open) openChat();
+    talk.on = true; talk.misses = 0; chatEl.classList.add("talking");
+    if (canSpeak) speechSynthesis.getVoices();
+    const first = chat.msgs.filter(m => m.role === "user").length === 0;
+    talkState("speaking", "Roo is talking…");
+    await say(first ? `Hi${session && session.firstName && session.firstName !== "there" ? " " + session.firstName : ""}! I'm Roo. What can I help you with?` : "I'm listening.");
+    listen();
+  }
+  function stopTalk(note) {
+    talk.on = false; chatEl.classList.remove("talking");
+    try { talk.rec && talk.rec.abort(); } catch {}
+    talk.rec = null; if (canSpeak) speechSynthesis.cancel();
+    if (note) { chat.msgs.push({ role: "assistant", content: note }); drawChat(); }
+  }
+  if (SR) { document.getElementById("roo-talk").classList.remove("hidden"); document.getElementById("roo-mic").classList.remove("hidden"); }
+  document.getElementById("roo-talk").onclick = () => talk.on ? stopTalk() : startTalk();
+  document.getElementById("roo-mic").onclick = startTalk;
+  document.getElementById("roo-stop").onclick = () => stopTalk();
+  document.getElementById("roo-open").onclick = openChat;
+  document.getElementById("roo-close").onclick = () => { stopTalk(); closeChat(); };
+  document.getElementById("roo-form").onsubmit = e => { e.preventDefault(); const i = document.getElementById("roo-in"); const v = i.value; i.value = ""; ask(v); };
+
+  load();
+})();
+</script>
+<script>
+// ---------- Language picker (any major language; Spanish first) ----------
+// Translates whatever is on screen through /api/translate (cached per phrase on the server and in this browser).
+// The caregiver's own typing and names they enter are never sent. Roo answers in the same language.
+(() => {
+  const LANGS = [["en","English"],["es","Español"],["pl","Polski"],["zh","中文 (简体)"],["zh-TW","中文 (繁體)"],["ar","العربية"],["tl","Tagalog"],["ko","한국어"],["ru","Русский"],["uk","Українська"],["vi","Tiếng Việt"],["hi","हिन्दी"],["ur","اردو"],["gu","ગુજરાતી"],["fr","Français"],["pt","Português"],["ht","Kreyòl ayisyen"],["it","Italiano"],["de","Deutsch"],["el","Ελληνικά"],["ja","日本語"],["bn","বাংলা"],["pa","ਪੰਜਾਬੀ"],["so","Soomaali"],["sw","Kiswahili"],["am","አማርኛ"],["fa","فارسی"],["ro","Română"],["bs","Bosanski"],["sq","Shqip"],["ne","नेपाली"],["my","မြန်မာ"],["ti","ትግርኛ"],["yo","Yorùbá"]];
+  const NAME = Object.fromEntries(LANGS), RTL = ["ar", "ur", "fa"];
+  const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
+  const qs = new URLSearchParams(location.search).get("lang");
+  let cur = (qs && NAME[qs]) ? qs : (store.get("pcLang") || "en");
+  if (!NAME[cur]) cur = "en";
+  const cache = {};                                   // lang -> Map(original -> translated)
+  const mem = l => cache[l] || (cache[l] = new Map(Object.entries(JSON.parse(store.get("pcT_" + l) || "{}"))));
+  const saveMem = l => { const m = mem(l); if (m.size > 4000) return; store.set("pcT_" + l, JSON.stringify(Object.fromEntries(m))); };
+  const orig = new WeakMap(), origAttr = new WeakMap();
+  const ATTRS = ["placeholder", "aria-label", "title"];
+  const SKIP = new Set(["SCRIPT", "STYLE", "NOSCRIPT", "TEXTAREA", "INPUT", "SELECT", "OPTION", "svg", "SVG", "CANVAS", "CODE"]);
+  const pill = Object.assign(document.createElement("div"), { className: "trpill", textContent: "…" });
+  document.body.appendChild(pill);
+  let applying = false, timer = null, inflight = 0;
+  const worth = t => /[A-Za-z]{2}/.test(t);         // skip numbers, phone numbers, emoji, punctuation
+  function collect(root) {
+    const texts = [], attrs = [];
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, {
+      acceptNode(n) {
+        if (n.nodeType === 1) return (SKIP.has(n.nodeName) || n.hasAttribute("data-notr") || n.id === "langmenu") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP;
+        return NodeFilter.FILTER_ACCEPT;
+      } });
+    let n; while ((n = w.nextNode())) if (n.nodeType === 3) texts.push(n);
+    root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(el => { if (!el.closest("[data-notr],#langmenu")) attrs.push(el); });
+    return { texts, attrs };
+  }
+  function srcText(n) { // the English source of a text node (re-read if the app changed it since we translated)
+    const o = orig.get(n);
+    if (o && (n.nodeValue === o.tr)) return o.src;
+    return n.nodeValue;
+  }
+  const INL = new Set(["B", "STRONG", "I", "EM", "U", "BR"]);
+  const unitOrig = new WeakMap();
+  function units(root) {
+    const out = [];
+    root.querySelectorAll("p,h1,h2,h3,li,div,span,label,small,td").forEach(el => {
+      if (el.closest("[data-notr],#langmenu") || !el.children.length) return;
+      if (![...el.querySelectorAll("*")].every(c => INL.has(c.tagName) && !c.attributes.length)) return;
+      if (!/[A-Za-z]{2}/.test(el.textContent) || el.textContent.length > 700) return;
+      out.push(el);
+    });
+    return out;
+  }
+  const tagSig = h => (h.match(/<\/?[a-z]+\s*\/?>/gi) || []).map(t => t.toLowerCase().replace(/\s/g, "")).sort().join("");
+  async function pass() {
+    timer = null;
+    const U = units(document.body), inUnit = new Set();
+    U.forEach(el => { const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) inUnit.add(n); });
+    let { texts, attrs } = collect(document.body);
+    texts = texts.filter(n => !inUnit.has(n));
+    if (cur === "en") {
+      applying = true;
+      U.forEach(el => { const o = unitOrig.get(el); if (o && el.innerHTML === o.tr) el.innerHTML = o.src; unitOrig.delete(el); });
+      texts.forEach(n => { const o = orig.get(n); if (o && n.nodeValue === o.tr) n.nodeValue = o.src; orig.delete(n); });
+      attrs.forEach(el => { const o = origAttr.get(el); if (o) for (const [a, v] of Object.entries(o)) el.setAttribute(a, v); origAttr.delete(el); });
+      applying = false; return;
+    }
+    const m = mem(cur), need = new Set();
+    const items = texts.map(n => { const src = srcText(n); const core = src.trim(); return { n, src, core }; }).filter(x => x.core && worth(x.core));
+    items.forEach(x => { if (!m.has(x.core)) need.add(x.core); });
+    const unitItems = U.map(el => { const o = unitOrig.get(el); const src = (o && el.innerHTML === o.tr) ? o.src : el.innerHTML; return { el, src: src.trim() }; });
+    unitItems.forEach(x => { if (!m.has(x.src)) need.add(x.src); });
+    const attrItems = [];
+    attrs.forEach(el => { const o = origAttr.get(el) || {}; ATTRS.forEach(a => { if (!el.hasAttribute(a)) return; const v = el.getAttribute(a); const src = (o[a] && o[a + "#tr"] === v) ? o[a] : v; if (worth(src)) { attrItems.push({ el, a, src }); if (!m.has(src)) need.add(src); } }); });
+    if (need.size) await fetchTr(cur, [...need]);
+    if (cur === "en") return;
+    applying = true;
+    for (const x of items) {
+      const t = m.get(x.core); if (!t) continue;
+      const lead = x.src.match(/^\s*/)[0], trail = x.src.match(/\s*$/)[0], out = lead + t + trail;
+      if (x.n.nodeValue !== out) { x.n.nodeValue = out; orig.set(x.n, { src: x.src, tr: out }); }
+    }
+    for (const x of unitItems) {
+      const t = m.get(x.src);
+      if (!t || tagSig(t) !== tagSig(x.src) || /<(?!\/?(b|strong|i|em|u|br)\b)/i.test(t)) continue;   // only our own simple tags
+      if (x.el.innerHTML !== t) { x.el.innerHTML = t; unitOrig.set(x.el, { src: x.src, tr: x.el.innerHTML }); }
+    }
+    for (const x of attrItems) {
+      const t = m.get(x.src); if (!t) continue;
+      const o = origAttr.get(x.el) || {}; o[x.a] = x.src; o[x.a + "#tr"] = t; origAttr.set(x.el, o);
+      if (x.el.getAttribute(x.a) !== t) x.el.setAttribute(x.a, t);
+    }
+    applying = false;
+  }
+  async function fetchTr(l, list) {
+    inflight++; pill.textContent = l === "es" ? "Traduciendo…" : "…"; pill.classList.add("on");
+    try {
+      for (let i = 0; i < list.length; i += 100) {
+        const chunk = list.slice(i, i + 100);
+        const r = await fetch("/api/translate", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lang: l, strings: chunk }) });
+        const j = await r.json().catch(() => ({}));
+        (j.translations || []).forEach((t, k) => { if (t) mem(l).set(chunk[k], t); });
+      }
+      saveMem(l);
+    } catch {} finally { if (--inflight <= 0) { inflight = 0; pill.classList.remove("on"); } }
+  }
+  const schedule = () => { if (!timer) timer = setTimeout(pass, 40); };
+  new MutationObserver(() => { if (!applying) schedule(); }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+  function setLang(l) {
+    cur = NAME[l] ? l : "en"; store.set("pcLang", cur); window.__pcLang = cur;
+    document.documentElement.lang = cur; document.documentElement.dir = RTL.includes(cur) ? "rtl" : "ltr";
+    document.getElementById("langname").textContent = cur === "en" ? "Español?" : NAME[cur];
+    window.dispatchEvent(new Event("pclang"));
+    schedule();
+  }
+  const menu = document.getElementById("langmenu"), list = document.getElementById("langlist");
+  list.innerHTML = LANGS.map(([c, n], i) => `<button type="button" data-l="${c}" class="${i < 2 ? "top" : ""}">${n}${c === "es" ? " — Spanish" : ""}</button>`).join("");
+  document.getElementById("langbtn").onclick = () => { list.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.l === cur)); menu.classList.remove("hidden"); };
+  document.getElementById("langclose").onclick = () => menu.classList.add("hidden");
+  menu.onclick = e => { if (e.target === menu) menu.classList.add("hidden"); };
+  list.onclick = e => { const b = e.target.closest("[data-l]"); if (!b) return; menu.classList.add("hidden"); setLang(b.dataset.l); };
+  document.getElementById("langbtn").setAttribute("data-notr", "");
+  setLang(cur);
+})();
+</script>
+
+</body>
+</html>
